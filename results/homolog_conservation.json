@@ -1,0 +1,166 @@
+{
+ "dataset": {
+  "query": "(xref:interpro-IPR012327) AND (length:[200 TO 245])",
+  "n_sequences_downloaded": 387,
+  "n_homologs_kept": 127,
+  "keep_rule": "global alignment vs Upf31: aligned_len>=150 and identity>=0.40"
+ },
+ "positions": {
+  "3": {
+   "upf31_residue": "Y",
+   "counts": {
+    "Y": 121,
+    "F": 1
+   },
+   "missing": 5,
+   "n": 127
+  },
+  "7": {
+   "upf31_residue": "K",
+   "counts": {
+    "K": 121,
+    "Q": 1
+   },
+   "missing": 5,
+   "n": 127
+  },
+  "50": {
+   "upf31_residue": "D",
+   "counts": {
+    "D": 105,
+    "E": 22
+   },
+   "missing": 0,
+   "n": 127
+  },
+  "92": {
+   "upf31_residue": "D",
+   "counts": {
+    "D": 127
+   },
+   "missing": 0,
+   "n": 127
+  },
+  "93": {
+   "upf31_residue": "P",
+   "counts": {
+    "P": 127
+   },
+   "missing": 0,
+   "n": 127
+  },
+  "94": {
+   "upf31_residue": "P",
+   "counts": {
+    "P": 126,
+    "S": 1
+   },
+   "missing": 0,
+   "n": 127
+  },
+  "95": {
+   "upf31_residue": "Y",
+   "counts": {
+    "Y": 127
+   },
+   "missing": 0,
+   "n": 127
+  },
+  "185": {
+   "upf31_residue": "F",
+   "counts": {
+    "F": 80,
+    "Y": 45,
+    "R": 1,
+    "A": 1
+   },
+   "missing": 0,
+   "n": 127
+  },
+  "186": {
+   "upf31_residue": "R",
+   "counts": {
+    "R": 71,
+    "T": 24,
+    "I": 17,
+    "N": 14,
+    "K": 1
+   },
+   "missing": 0,
+   "n": 127
+  }
+ },
+ "by_identity_bin": {
+  ">=0.90": {
+   "n": 11,
+   "pos185": {
+    "F": 11
+   },
+   "pos186": {
+    "R": 11
+   },
+   "pos92": {
+    "D": 11
+   }
+  },
+  "0.70-0.90": {
+   "n": 2,
+   "pos185": {
+    "F": 2
+   },
+   "pos186": {
+    "R": 2
+   },
+   "pos92": {
+    "D": 2
+   }
+  },
+  "0.55-0.70": {
+   "n": 2,
+   "pos185": {
+    "F": 2
+   },
+   "pos186": {
+    "R": 1,
+    "T": 1
+   },
+   "pos92": {
+    "D": 2
+   }
+  },
+  "0.45-0.55": {
+   "n": 90,
+   "pos185": {
+    "F": 49,
+    "Y": 41
+   },
+   "pos186": {
+    "R": 47,
+    "I": 16,
+    "N": 14,
+    "T": 13
+   },
+   "pos92": {
+    "D": 90
+   }
+  },
+  "0.40-0.45": {
+   "n": 22,
+   "pos185": {
+    "F": 16,
+    "Y": 4,
+    "R": 1,
+    "A": 1
+   },
+   "pos186": {
+    "T": 10,
+    "R": 10,
+    "K": 1,
+    "I": 1
+   },
+   "pos92": {
+    "D": 22
+   }
+  }
+ }
+}

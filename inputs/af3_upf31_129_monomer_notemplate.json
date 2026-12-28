@@ -1,0 +1,19 @@
+[
+ {
+  "name": "UPF31_129_monomer_notemplate",
+  "modelSeeds": [
+   "129003"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "MRYPGGKGGAGVYQTIINNIPPHDTYIETHLGGGNILERKRPAARSIGIDIDREVIQAWQQLDVDGLELHCGDAVAWLEGHAFTGREFVYVDPPYVMDSRRGGKLYRHEYDDADHVRLLDVLAGLPCAVMVSGYDSPIYDSSPLATWRTIEFNAMTRGGIAIERLWMNYPEPDALHDLRYLGNNFRERERIKRKKARWQAKLAKLDPLERAAIMECLRELEAVE",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ],
+  "dialect": "alphafoldserver",
+  "version": 3
+ }
+]

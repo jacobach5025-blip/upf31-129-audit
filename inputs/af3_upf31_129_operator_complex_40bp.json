@@ -1,0 +1,31 @@
+[
+ {
+  "name": "UPF31_129_operator_complex_40bp",
+  "modelSeeds": [
+   "129001"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "MRYPGGKGGAGVYQTIINNIPPHDTYIETHLGGGNILERKRPAARSIGIDIDREVIQAWQQLDVDGLELHCGDAVAWLEGHAFTGREFVYVDPPYVMDSRRGGKLYRHEYDDADHVRLLDVLAGLPCAVMVSGYDSPIYDSSPLATWRTIEFNAMTRGGIAIERLWMNYPEPDALHDLRYLGNNFRERERIKRKKARWQAKLAKLDPLERAAIMECLRELEAVE",
+     "count": 1,
+     "useStructureTemplate": true
+    }
+   },
+   {
+    "dnaSequence": {
+     "sequence": "ACTTGGCCAGCATCGTCAGAAATGGCGATGCTGTCAAGGA",
+     "count": 1
+    }
+   },
+   {
+    "dnaSequence": {
+     "sequence": "TCCTTGACAGCATCGCCATTTCTGACGATGCTGGCCAAGT",
+     "count": 1
+    }
+   }
+  ],
+  "dialect": "alphafoldserver",
+  "version": 3
+ }
+]

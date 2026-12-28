@@ -1,0 +1,999 @@
+{
+ "update": "2026-12-28 11:20 KST",
+ "upf31": {
+  "accession": "AMR82478.1",
+  "locus_tag": "A2G96_31905",
+  "length": 224,
+  "seq_sha256": "b2ce5a327b7d0f0ab2e2171d9cb236ad81d554d94d728e16f3597e0d1023d6e9",
+  "residues_92_95": "DPPY",
+  "residues_185_186": "FR"
+ },
+ "plasmid_CP014846": {
+  "accession": "CP014846.1",
+  "length": 60711,
+  "organism": "Cupriavidus nantongensis",
+  "plasmid": "Cupriavidus nantongensis strain X1 plasmid, complete sequence",
+  "upf31_location": "17491..18165 (-1)",
+  "translation_equals_AMR82478.1": true,
+  "n_operators": 16,
+  "operator_starts": [
+   11099,
+   18201,
+   18245,
+   30763,
+   34679,
+   34711,
+   34757,
+   38125,
+   38153,
+   38197,
+   38243,
+   44945,
+   44973,
+   59586,
+   59635,
+   59673
+  ],
+  "operators": [
+   {
+    "start_1based": 11099,
+    "end_1based": 11116,
+    "seq": "ATCGTGGATGCTGTCGAT",
+    "center_1based": 11107.5,
+    "base15_plus": {
+     "pos": 11122,
+     "base": "G"
+    },
+    "base15_minus": {
+     "pos": 11093,
+     "base": "G"
+    }
+   },
+   {
+    "start_1based": 18201,
+    "end_1based": 18218,
+    "seq": "ATCGTCAGAAATGGCGAT",
+    "center_1based": 18209.5,
+    "base15_plus": {
+     "pos": 18224,
+     "base": "C"
+    },
+    "base15_minus": {
+     "pos": 18195,
+     "base": "C"
+    }
+   },
+   {
+    "start_1based": 18245,
+    "end_1based": 18262,
+    "seq": "ATCGCCAGGAACGGCGAT",
+    "center_1based": 18253.5,
+    "base15_plus": {
+     "pos": 18268,
+     "base": "C"
+    },
+    "base15_minus": {
+     "pos": 18239,
+     "base": "A"
+    }
+   },
+   {
+    "start_1based": 30763,
+    "end_1based": 30780,
+    "seq": "ATCGGTCAGGGCGGCGAT",
+    "center_1based": 30771.5,
+    "base15_plus": {
+     "pos": 30786,
+     "base": "C"
+    },
+    "base15_minus": {
+     "pos": 30757,
+     "base": "G"
+    }
+   },
+   {
+    "start_1based": 34679,
+    "end_1based": 34696,
+    "seq": "ATCGCCACCTTTGACGAT",
+    "center_1based": 34687.5,
+    "base15_plus": {
+     "pos": 34702,
+     "base": "G"
+    },
+    "base15_minus": {
+     "pos": 34673,
+     "base": "A"
+    }
+   },
+   {
+    "start_1based": 34711,
+    "end_1based": 34728,
+    "seq": "ATCGCCAGTTCCGACGAT",
+    "center_1based": 34719.5,
+    "base15_plus": {
+     "pos": 34734,
+     "base": "C"
+    },
+    "base15_minus": {
+     "pos": 34705,
+     "base": "C"
+    }
+   },
+   {
+    "start_1based": 34757,
+    "end_1based": 34774,
+    "seq": "ATCGCCGCTTCTGACGAT",
+    "center_1based": 34765.5,
+    "base15_plus": {
+     "pos": 34780,
+     "base": "C"
+    },
+    "base15_minus": {
+     "pos": 34751,
+     "base": "A"
+    }
+   },
+   {
+    "start_1based": 38125,
+    "end_1based": 38142,
+    "seq": "ATCGCCAGAAACGACGAT",
+    "center_1based": 38133.5,
+    "base15_plus": {
+     "pos": 38148,
+     "base": "G"
+    },
+    "base15_minus": {
+     "pos": 38119,
+     "base": "A"
+    }
+   },
+   {
+    "start_1based": 38153,
+    "end_1based": 38170,
+    "seq": "ATCGTCAAAGCCGACGAT",
+    "center_1based": 38161.5,
+    "base15_plus": {
+     "pos": 38176,
+     "base": "G"
+    },
+    "base15_minus": {
+     "pos": 38147,
+     "base": "A"
+    }
+   },
+   {
+    "start_1based": 38197,
+    "end_1based": 38214,
+    "seq": "ATCGCCGGAAACGACGAT",
+    "center_1based": 38205.5,
+    "base15_plus": {
+     "pos": 38220,
+     "base": "G"
+    },
+    "base15_minus": {
+     "pos": 38191,
+     "base": "C"
+    }
+   },
+   {
+    "start_1based": 38243,
+    "end_1based": 38260,
+    "seq": "ATCGCCAGGAATGGCGAT",
+    "center_1based": 38251.5,
+    "base15_plus": {
+     "pos": 38266,
+     "base": "C"
+    },
+    "base15_minus": {
+     "pos": 38237,
+     "base": "A"
+    }
+   },
+   {
+    "start_1based": 44945,
+    "end_1based": 44962,
+    "seq": "ATCGCCATTTCTGACGAT",
+    "center_1based": 44953.5,
+    "base15_plus": {
+     "pos": 44968,
+     "base": "C"
+    },
+    "base15_minus": {
+     "pos": 44939,
+     "base": "A"
+    }
+   },
+   {
+    "start_1based": 44973,
+    "end_1based": 44990,
+    "seq": "ATCGCCATCTACAGCGAT",
+    "center_1based": 44981.5,
+    "base15_plus": {
+     "pos": 44996,
+     "base": "C"
+    },
+    "base15_minus": {
+     "pos": 44967,
+     "base": "A"
+    }
+   },
+   {
+    "start_1based": 59586,
+    "end_1based": 59603,
+    "seq": "ATCGCCGCATCCGACGAT",
+    "center_1based": 59594.5,
+    "base15_plus": {
+     "pos": 59609,
+     "base": "C"
+    },
+    "base15_minus": {
+     "pos": 59580,
+     "base": "A"
+    }
+   },
+   {
+    "start_1based": 59635,
+    "end_1based": 59652,
+    "seq": "ATCGCCATTTCCGGCGAT",
+    "center_1based": 59643.5,
+    "base15_plus": {
+     "pos": 59658,
+     "base": "C"
+    },
+    "base15_minus": {
+     "pos": 59629,
+     "base": "A"
+    }
+   },
+   {
+    "start_1based": 59673,
+    "end_1based": 59690,
+    "seq": "ATCGCCAGTTCCGACGAT",
+    "center_1based": 59681.5,
+    "base15_plus": {
+     "pos": 59696,
+     "base": "C"
+    },
+    "base15_minus": {
+     "pos": 59667,
+     "base": "A"
+    }
+   }
+  ],
+  "operator_array_near_upf31": [
+   18201,
+   18245
+  ],
+  "operator_spacings_all": [
+   7102,
+   44,
+   12518,
+   3916,
+   32,
+   46,
+   3368,
+   28,
+   44,
+   46,
+   6702,
+   28,
+   14613,
+   49,
+   38
+  ],
+  "chosen_operator": {
+   "start_1based": 18201,
+   "end_1based": 18218,
+   "seq": "ATCGTCAGAAATGGCGAT",
+   "center_1based": 18209.5,
+   "base15_plus": {
+    "pos": 18224,
+    "base": "C"
+   },
+   "base15_minus": {
+    "pos": 18195,
+    "base": "C"
+   }
+  },
+  "chosen_operator_distance_to_start_codon": 36,
+  "second_operator_18245": {
+   "start_1based": 18245,
+   "end_1based": 18262,
+   "seq": "ATCGCCAGGAACGGCGAT",
+   "center_1based": 18253.5,
+   "base15_plus": {
+    "pos": 18268,
+    "base": "C"
+   },
+   "base15_minus": {
+    "pos": 18239,
+    "base": "A"
+   }
+  },
+  "n_base15_C_plus": 11,
+  "n_base15_C_minus": 3
+ },
+ "pBP136": {
+  "accession": "NZ_OR146256.1",
+  "length": 42389,
+  "upf31_location": "15812..16486 (1)",
+  "upf31_protein_id": [
+   "WP_011666394.1"
+  ],
+  "upf31_len": 224,
+  "upf31_185_186": "FR",
+  "identity_to_AMR82478": 89.7,
+  "n_operators": 16,
+  "operator_starts": [
+   3727,
+   13250,
+   15712,
+   17467,
+   17514,
+   17553,
+   17602,
+   31763,
+   31800,
+   31835,
+   38990,
+   39034,
+   39062,
+   42136,
+   42179,
+   42211
+  ],
+  "n_base15_C_plus": 4,
+  "n_base15_C_minus": 7,
+  "operators_upstream_of_upf31": [
+   15712
+  ]
+ },
+ "window_18190_18229": {
+  "plus_5to3": "ACTTGGCCAGCATCGTCAGAAATGGCGATGCTGTCAAGGA",
+  "minus_5to3": "TCCTTGACAGCATCGCCATTTCTGACGATGCTGGCCAAGT",
+  "length": 40,
+  "operator_offset_1based": 12,
+  "operator_in_window": "ATCGTCAGAAATGGCGAT",
+  "base15_plus_pos_in_window": 35,
+  "base15_plus_base": "C",
+  "base15_minus_pos_in_window": 35,
+  "base15_minus_base": "C",
+  "base15_minus_plus_coord": 18195,
+  "base15_minus_plus_strand_base": "G",
+  "spacer_between_operator_end_and_base15": 5,
+  "center_to_base15_bp": 14.5,
+  "turns_at_34.3deg_per_bp": 1.382,
+  "axial_rise_A_at_3_4A_per_bp": 49.3,
+  "gc": 0.525,
+  "composition": {
+   "A": 11,
+   "C": 9,
+   "G": 12,
+   "T": 8
+  }
+ },
+ "scrambled": {
+  "plus_5to3": "GTACGGGGAGCAGAATCTGAAGGACTATTCCGCTTCCGAA",
+  "minus_5to3": "TTCGGAAGCGGAATAGTCCTTCAGATTCTGCTCCCCGTAC",
+  "composition": {
+   "A": 11,
+   "C": 9,
+   "G": 12,
+   "T": 8
+  },
+  "gc": 0.525,
+  "identity_to_operator_window": 16,
+  "operator_motif_present": false
+ },
+ "homolog_conservation": {
+  "dataset": {
+   "query": "(xref:interpro-IPR012327) AND (length:[200 TO 245])",
+   "n_sequences_downloaded": 387,
+   "n_homologs_kept": 127,
+   "keep_rule": "global alignment vs Upf31: aligned_len>=150 and identity>=0.40"
+  },
+  "DPPY_92_95": {
+   "92": {
+    "D": 127
+   },
+   "93": {
+    "P": 127
+   },
+   "94": {
+    "P": 126,
+    "S": 1
+   },
+   "95": {
+    "Y": 127
+   }
+  },
+  "F185": {
+   "counts": {
+    "F": 80,
+    "Y": 45,
+    "R": 1,
+    "A": 1
+   },
+   "n": 127,
+   "aromatic_FY": 125,
+   "aromatic_frac": 0.9843
+  },
+  "R186": {
+   "counts": {
+    "R": 71,
+    "T": 24,
+    "I": 17,
+    "N": 14,
+    "K": 1
+   },
+   "n": 127,
+   "R_frac": 0.5591
+  },
+  "identity_ge_90": {
+   "n": 11,
+   "pos185": {
+    "F": 11
+   },
+   "pos186": {
+    "R": 11
+   },
+   "pos92": {
+    "D": 11
+   }
+  },
+  "by_identity_bin": {
+   ">=0.90": {
+    "n": 11,
+    "pos185": {
+     "F": 11
+    },
+    "pos186": {
+     "R": 11
+    },
+    "pos92": {
+     "D": 11
+    }
+   },
+   "0.70-0.90": {
+    "n": 2,
+    "pos185": {
+     "F": 2
+    },
+    "pos186": {
+     "R": 2
+    },
+    "pos92": {
+     "D": 2
+    }
+   },
+   "0.55-0.70": {
+    "n": 2,
+    "pos185": {
+     "F": 2
+    },
+    "pos186": {
+     "R": 1,
+     "T": 1
+    },
+    "pos92": {
+     "D": 2
+    }
+   },
+   "0.45-0.55": {
+    "n": 90,
+    "pos185": {
+     "F": 49,
+     "Y": 41
+    },
+    "pos186": {
+     "R": 47,
+     "I": 16,
+     "N": 14,
+     "T": 13
+    },
+    "pos92": {
+     "D": 90
+    }
+   },
+   "0.40-0.45": {
+    "n": 22,
+    "pos185": {
+     "F": 16,
+     "Y": 4,
+     "R": 1,
+     "A": 1
+    },
+    "pos186": {
+     "T": 10,
+     "R": 10,
+     "K": 1,
+     "I": 1
+    },
+    "pos92": {
+     "D": 22
+    }
+   }
+  }
+ },
+ "AFDB_model": {
+  "entry": "AF-A0A142JWL6-F1",
+  "uniprot": "A0A142JWL6",
+  "version": 6,
+  "model_len": 224,
+  "plddt_mean": 89.78,
+  "plddt_median": 93.38,
+  "frac_ge_90": 0.705,
+  "frac_ge_70": 0.915,
+  "plddt_92_95": [
+   92.7,
+   89.5,
+   83.3,
+   81.1
+  ],
+  "plddt_185_186": [
+   84.2,
+   86.7
+  ],
+  "helix_runs_O_N_i4": [
+   [
+    12,
+    15
+   ],
+   [
+    34,
+    36
+   ],
+   [
+    52,
+    57
+   ],
+   [
+    73,
+    77
+   ],
+   [
+    111,
+    121
+   ],
+   [
+    136,
+    138
+   ],
+   [
+    184,
+    199
+   ],
+   [
+    206,
+    218
+   ]
+  ],
+  "helix_covering_185_186": [
+   [
+    184,
+    199
+   ]
+  ],
+  "template_ids": [
+   "2DPM",
+   "2G1P",
+   "4RTQ",
+   "1YF3"
+  ],
+  "template_origin": "reference database",
+  "template_rows": [
+   [
+    "2DPM",
+    "PDB",
+    "1"
+   ],
+   [
+    "2G1P",
+    "PDB",
+    "2"
+   ],
+   [
+    "4RTQ",
+    "PDB",
+    "3"
+   ],
+   [
+    "1YF3",
+    "PDB",
+    "4"
+   ]
+  ]
+ },
+ "afdb_plddt_per_residue": [
+  58.94,
+  60.56,
+  67.88,
+  61.31,
+  62.88,
+  71.06,
+  80.62,
+  77.56,
+  81.56,
+  81.19,
+  85.06,
+  90.5,
+  92.81,
+  94.12,
+  93.5,
+  95.31,
+  96.0,
+  94.94,
+  96.38,
+  97.19,
+  97.0,
+  96.88,
+  97.06,
+  96.81,
+  98.31,
+  98.5,
+  98.56,
+  98.0,
+  96.44,
+  94.81,
+  93.94,
+  90.81,
+  89.25,
+  90.88,
+  91.31,
+  94.88,
+  94.69,
+  92.56,
+  93.5,
+  94.75,
+  94.19,
+  94.94,
+  95.81,
+  95.88,
+  97.5,
+  98.0,
+  98.38,
+  97.94,
+  98.0,
+  96.06,
+  94.75,
+  92.69,
+  93.31,
+  92.88,
+  92.5,
+  95.5,
+  94.62,
+  93.56,
+  94.62,
+  93.5,
+  92.81,
+  90.19,
+  87.06,
+  90.75,
+  90.44,
+  91.94,
+  96.88,
+  97.12,
+  97.75,
+  97.69,
+  97.19,
+  95.56,
+  94.75,
+  95.62,
+  96.0,
+  96.38,
+  98.0,
+  97.81,
+  96.31,
+  95.94,
+  97.0,
+  96.56,
+  97.44,
+  95.69,
+  94.88,
+  96.12,
+  98.31,
+  98.5,
+  98.62,
+  98.44,
+  97.19,
+  92.69,
+  89.5,
+  83.31,
+  81.06,
+  73.5,
+  68.31,
+  62.03,
+  61.34,
+  67.5,
+  56.25,
+  57.62,
+  60.28,
+  61.12,
+  62.56,
+  61.97,
+  65.12,
+  73.0,
+  78.94,
+  82.19,
+  85.06,
+  86.81,
+  89.38,
+  91.25,
+  91.62,
+  92.19,
+  94.62,
+  95.81,
+  95.31,
+  94.81,
+  96.94,
+  97.38,
+  95.81,
+  95.56,
+  97.38,
+  96.94,
+  97.56,
+  98.12,
+  98.44,
+  98.25,
+  97.06,
+  94.44,
+  91.19,
+  88.81,
+  86.75,
+  87.56,
+  87.69,
+  88.38,
+  89.94,
+  88.0,
+  88.75,
+  91.31,
+  91.0,
+  92.81,
+  92.06,
+  93.69,
+  96.81,
+  96.25,
+  96.38,
+  94.94,
+  94.62,
+  91.69,
+  89.56,
+  85.25,
+  81.69,
+  76.25,
+  70.5,
+  69.12,
+  79.44,
+  82.88,
+  85.06,
+  88.81,
+  91.25,
+  94.62,
+  96.0,
+  97.56,
+  97.81,
+  97.31,
+  96.5,
+  94.81,
+  93.19,
+  88.94,
+  85.62,
+  89.62,
+  93.31,
+  93.88,
+  92.62,
+  91.19,
+  90.38,
+  90.0,
+  91.06,
+  87.25,
+  83.5,
+  86.75,
+  84.19,
+  86.69,
+  91.88,
+  91.06,
+  90.62,
+  94.56,
+  91.75,
+  91.12,
+  93.44,
+  94.5,
+  92.69,
+  93.12,
+  96.0,
+  95.19,
+  93.5,
+  95.12,
+  94.75,
+  94.19,
+  93.69,
+  95.88,
+  94.62,
+  96.56,
+  95.31,
+  96.25,
+  94.81,
+  95.38,
+  92.88,
+  94.12,
+  93.94,
+  91.56,
+  92.12,
+  92.56,
+  90.94,
+  89.88,
+  90.25,
+  88.19,
+  80.31,
+  73.88,
+  69.69,
+  56.41
+ ],
+ "afdb_template_details": [
+  {
+   "accession": "2DPM",
+   "db": "PDB",
+   "template_id": 1
+  },
+  {
+   "accession": "2G1P",
+   "db": "PDB",
+   "template_id": 2
+  },
+  {
+   "accession": "4RTQ",
+   "db": "PDB",
+   "template_id": 3
+  },
+  {
+   "accession": "1YF3",
+   "db": "PDB",
+   "template_id": 4
+  }
+ ],
+ "af3_complex_templates": {
+  "op": {
+   "present": true,
+   "n_hits": 4,
+   "hits": [
+    {
+     "hit": 0,
+     "entry": "2dpm",
+     "n_aligned": 78,
+     "query_range_0based": [
+      1,
+      83
+     ],
+     "query_range_1based": [
+      2,
+      84
+     ]
+    },
+    {
+     "hit": 1,
+     "entry": "2dpm",
+     "n_aligned": 117,
+     "query_range_0based": [
+      50,
+      169
+     ],
+     "query_range_1based": [
+      51,
+      170
+     ]
+    },
+    {
+     "hit": 2,
+     "entry": "7m6b",
+     "n_aligned": 76,
+     "query_range_0based": [
+      0,
+      78
+     ],
+     "query_range_1based": [
+      1,
+      79
+     ]
+    },
+    {
+     "hit": 3,
+     "entry": "7m6b",
+     "n_aligned": 118,
+     "query_range_0based": [
+      55,
+      176
+     ],
+     "query_range_1based": [
+      56,
+      177
+     ]
+    }
+   ]
+  },
+  "sc": {
+   "present": true,
+   "n_hits": 4,
+   "hits": [
+    {
+     "hit": 0,
+     "entry": "2dpm",
+     "n_aligned": 78,
+     "query_range_0based": [
+      1,
+      83
+     ],
+     "query_range_1based": [
+      2,
+      84
+     ]
+    },
+    {
+     "hit": 1,
+     "entry": "2dpm",
+     "n_aligned": 117,
+     "query_range_0based": [
+      50,
+      169
+     ],
+     "query_range_1based": [
+      51,
+      170
+     ]
+    },
+    {
+     "hit": 2,
+     "entry": "7m6b",
+     "n_aligned": 76,
+     "query_range_0based": [
+      0,
+      78
+     ],
+     "query_range_1based": [
+      1,
+      79
+     ]
+    },
+    {
+     "hit": 3,
+     "entry": "7m6b",
+     "n_aligned": 118,
+     "query_range_0based": [
+      55,
+      176
+     ],
+     "query_range_1based": [
+      56,
+      177
+     ]
+    }
+   ]
+  },
+  "opnt": {
+   "present": false,
+   "n_hits": 0,
+   "hits": [],
+   "note": "no templates/ directory in this AF3 output (useStructureTemplate=false)"
+  }
+ },
+ "novelty_audit": {
+  "github_repos_queries": 8,
+  "github_repos_zero_hits": 7,
+  "github_repos_nonzero": {
+   "gh_repo_conjecture_129_dash.json": {
+    "query": "conjecture-129",
+    "total_count": 2
+   }
+  },
+  "github_issues_zero": true,
+  "zenodo_queries": 7,
+  "zenodo_cc_all_records": 36,
+  "europepmc_claude_conjectures": 1,
+  "europepmc_claude_conjectures_and_129": 0,
+  "europepmc_incp1_upf31": 2,
+  "openalex_upf31_methylation": 1,
+  "openalex_upf31_incp1": 3,
+  "prior_audits_found": 0,
+  "scope": "Zenodo, GitHub repos+issues, Europe PMC, OpenAlex, web search (2026-12-27); X not searched"
+ }
+}

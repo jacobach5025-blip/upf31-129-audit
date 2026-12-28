@@ -1,0 +1,83 @@
+# 업데이트: 2026-12-28 11:20 KST
+# Status: local preprint build (v1.0.0) — single local git commit; no external push, no Release, no DOI (local build pending release / DOI pending)
+cff-version: 1.2.0
+message: "If you use this manuscript, dataset or code, please cite this record (v1.0.0; local preprint build; DOI pending) and the prior work it builds on (Claude Conjecture #129, Version 3, 2026-12-17; Elg et al. 2025 Mol Biol Evol 10.1093/molbev/msaf062)."
+type: software
+title: "An independent computational audit of Claude Conjecture #129 — IncP-1 plasmid repressor Upf31: operator / base-15 geometry, a three-job (15-model) AlphaFold 3 operator-versus-scrambled DNA test with a template-free control, and the distance to the catalytic DPPY loop"
+abstract: >-
+  Independent computational audit of Claude Conjecture #129 (the plasmid repressor Upf31 may
+  methylate DNA at a fixed distance outside its binding site; Version 3, 2026-12-17). Phase 1
+  re-verifies public records: CP014846.1 complement(17491..18165) = AMR82478.1 (224 aa), 16
+  ATCG-N10-CGAT operators, chosen operator 18201-18218 ATCGTCAGAAATGGCGAT, base 15 at window
+  position 35 on both strands (plus 18224 C, minus 18195 C), 14.5 bp = 1.38 turn ~ 49 A from the
+  operator centre; CDD Dam 2-167, motif IV DPPY 92-95; 127 UniProt IPR012327 homologs (DPPY
+  100 %, F185 aromatic 125/127 = 98.4 %, R186 71/127 = 55.9 %); AFDB AF-A0A142JWL6-F1 v6 mean
+  pLDDT 89.78 with template rows 2DPM, 2G1P, 4RTQ, 1YF3 (all N6-adenine MTases). Phase 2: three
+  AlphaFold Server complex jobs x 5 models = 15 models (chains verified from the output mmCIF:
+  A = Upf31 224 aa, B = 40 nt plus-strand DNA, C = 40 nt complementary DNA): op = operator
+  40 bp dsDNA, useStructureTemplate=true, seed 129001; opnt = same complex, template-free,
+  seed 129004 (no templates/ directory); sc = composition-matched scrambled 40 bp dsDNA,
+  template on, seed 129002. Operator vs scrambled: complete 5/5 separation on ipTM (op 0.35-0.36;
+  opnt 0.30-0.42, m0 0.42; sc 0.12-0.14), pTM (0.76-0.77; 0.75-0.78; 0.67-0.68), chain-pair ipTM
+  A-DNA, PAE min A->DNA (5.40-5.84; 5.47-6.56; 23.13-31.23 A), DNA->A (9.38-10.61; 8.31-11.08;
+  27.14-31.59 A), A pLDDT all-atom (88.74-90.13; 88.39-88.78; 86.46-87.70), DNA pLDDT
+  (58.66-62.51; 57.89-61.08; 55.45-57.82) and contacts <4 A (119-170; 100-132; 0-100). In all 10
+  operator models the same three segments contact DNA (10-14, 155-160, 184-197); F185 contacts
+  operator position 12-13 (base pair 9-8) at 1.67-2.58 A and R186 sits at base 7 (2.69-3.61 A
+  base contact in 9/10); base-15 base is never within 4 A (nearest R157 main-chain O 5.11-8.10 A).
+  DPPY lies on the base-15 side in all 10 operator models (near nucleotide 10.55-14.60 A, near
+  base 16.62-20.49 A, D92-base 17.85-21.58 A, far side 84.76-91.41 A) - no direct methyl-transfer
+  geometry; orientation 6 forward / 4 flipped. The template-free job reproduces the operator
+  docking signal (template circularity removed for DNA docking); absolute ipTM remains
+  low-to-moderate; no wet-lab data; not peer reviewed; no priority claim; local build, DOI pending.
+authors:
+  - name: "Gilboda (@gilboda1), Ph.D."
+    alias: gilboda1
+    orcid: "https://orcid.org/0009-0007-7658-6561"
+version: "1.0.0"
+date-released: 2026-12-28
+license: CC-BY-4.0
+keywords:
+  - Claude Conjecture 129
+  - Upf31
+  - IncP-1 plasmid
+  - Dam methyltransferase
+  - DPPY motif
+  - operator DNA
+  - base 15
+  - AlphaFold Server
+  - AlphaFold 3
+  - template-free control
+  - structural audit
+# v1.0.0 — local preprint build (single local git commit; no external push; no Release; no DOI — DOI pending) — 업데이트: 2026-12-28 11:20 KST
+# Related record: Claude Conjecture #129 https://conjectures.claude.com/genome-gazing/129
+references:
+  - type: article
+    title: "Claude Conjectures — Conjecture #129: The plasmid repressor Upf31 may methylate DNA at a fixed distance outside its binding site (Version 3, 2026-12-17)"
+    authors:
+      - name: "Anthropic"
+    year: 2026
+    url: "https://conjectures.claude.com/genome-gazing/129"
+  - type: article
+    title: "Evolution of a plasmid regulatory circuit ameliorates plasmid fitness cost"
+    authors:
+      - name: "Elg, C.A."
+      - name: "Mack, E."
+      - name: "Rolfsmeier, M."
+    journal: "Molecular Biology and Evolution"
+    volume: 42
+    issue: 4
+    start: msaf062
+    year: 2025
+    doi: "10.1093/molbev/msaf062"
+  - type: article
+    title: "Accurate structure prediction of biomolecular interactions with AlphaFold 3"
+    authors:
+      - name: "Abramson, J."
+    journal: "Nature"
+    volume: 630
+    start: 493
+    end: 500
+    year: 2024
+
+# 업데이트: 2026-12-28 11:20 KST · v1.0.0 local preprint build (not released; DOI pending) · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561

@@ -1,0 +1,417 @@
+{
+ "github_repos": {
+  "gh_repo_upf31.json": {
+   "query": "Upf31",
+   "http": 200,
+   "total_count": 0,
+   "items": []
+  },
+  "gh_repo_upf31_methylation.json": {
+   "query": "Upf31 methylation",
+   "http": 200,
+   "total_count": 0,
+   "items": []
+  },
+  "gh_repo_conjecture_129.json": {
+   "query": "\"conjecture 129\"",
+   "http": 200,
+   "total_count": 0,
+   "items": []
+  },
+  "gh_repo_genome_gazing_129.json": {
+   "query": "genome-gazing 129",
+   "http": 200,
+   "total_count": 0,
+   "items": []
+  },
+  "gh_repo_claude_conjecture_129.json": {
+   "query": "claude-conjecture-129",
+   "http": 200,
+   "total_count": 0,
+   "items": []
+  },
+  "gh_repo_conjecture_129_dash.json": {
+   "query": "conjecture-129",
+   "http": 200,
+   "total_count": 2,
+   "items": [
+    [
+     "KitaKen1/oeis-a129365-conjectures",
+     "Lean 4 proofs of the four OEIS A129365 conjectures: integrality, prime support, block invariance, and exact p-adic valua"
+    ],
+    [
+     "Aryia-Behroziuan/References",
+     " Poole, Mackworth & Goebel 1998, p. 1.  Russell & Norvig 2003, p. 55.  Definition of AI as the study of intelligent agen"
+    ]
+   ]
+  },
+  "gh_repo_incp1_upf31.json": {
+   "query": "IncP-1 Upf31",
+   "http": 200,
+   "total_count": 0,
+   "items": []
+  },
+  "gh_repo_claude_conjecture.json": {
+   "query": "claude conjecture 129",
+   "http": 200,
+   "total_count": 0,
+   "items": []
+  }
+ },
+ "github_issues": {
+  "gh_issue_genome_gazing_129.json": {
+   "query": "\"genome-gazing/129\"",
+   "http": 200,
+   "total_count": 0,
+   "items": []
+  },
+  "gh_issue_upf31.json": {
+   "query": "Upf31",
+   "http": 200,
+   "total_count": 0,
+   "items": []
+  }
+ },
+ "zenodo": {
+  "zenodo_upf31.json": {
+   "query": "Upf31",
+   "http": 200,
+   "total": 0,
+   "items": []
+  },
+  "zenodo_upf31_methylation.json": {
+   "query": "Upf31 AND methylation",
+   "http": 200,
+   "total": 0,
+   "items": []
+  },
+  "zenodo_conjecture_129.json": {
+   "query": "\"conjecture 129\" OR \"conjecture #129\"",
+   "http": 200,
+   "total": 1,
+   "items": [
+    {
+     "id": 25022674,
+     "title": "A supercongruence modulo p^3 at a rank-two attractor of the mirror bicubic: a proof of a conjecture of Beukers",
+     "creators": [
+      "Blanco Gómez, Roberto"
+     ],
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  "zenodo_related_129.json": {
+   "query": "related_identifiers:\"genome-gazing/129\"",
+   "http": 200,
+   "total": 0,
+   "items": []
+  },
+  "zenodo_gz129.json": {
+   "query": "\"genome-gazing/129\"",
+   "http": 200,
+   "total": 0,
+   "items": []
+  },
+  "zenodo_cg129.json": {
+   "query": "\"conjectures.claude.com/genome-gazing/129\"",
+   "http": 200,
+   "total": 0,
+   "items": []
+  },
+  "zenodo_cc_all.json": {
+   "query": "\"Claude Conjectures\"",
+   "http": 200,
+   "total": 36,
+   "items": [
+    {
+     "id": 25456726,
+     "title": "Independent Primary-Data Audit of 46 'Claude Conjectures'",
+     "creators": [
+      "Hubbs, Jed"
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "id": 25415476,
+     "title": "Independent Raw-Data Verification and Methodological Boundary Notes on Selected Conjectures",
+     "creators": [
+      "Jiang, Hanyu",
+      "Yue, Xiao (Michael)"
+     ],
+     "date": "2026-12-19"
+    },
+    {
+     "id": 25376308,
+     "title": "vanshjain-88/Conjecture_audit: v1.0: Independent check of Claude Conjecture #229",
+     "creators": [
+      "Jain, Vansh"
+     ],
+     "date": "2026-12-18"
+    },
+    {
+     "id": 25407498,
+     "title": "conjectures-audit: a metadata measurement of Anthropic's Claude Conjectures",
+     "creators": [
+      "Ruvalcaba, Cristian",
+      "Saluca Agentic AI Research Team"
+     ],
+     "date": "2026-12-18"
+    },
+    {
+     "id": 25467103,
+     "title": "Frozen audit materials for a claim–evidence audit of Anthropic's Claude Conjectures catalogue (snapshot of 18 December 2",
+     "creators": [
+      "Liu, Yanfeng"
+     ],
+     "date": "2026-12-18"
+    },
+    {
+     "id": 25463414,
+     "title": "Independent computational check of Claude Conjecture #199: is the glutamine codon CAG read mainly as glutamate in Sukuna",
+     "creators": [
+      "Levi, Kamen Petrov"
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "id": 25461916,
+     "title": "An independent computational test of Claude Conjecture #158: Moeniiplasma-related genes in Pezizales mitochondrial DNA",
+     "creators": [
+      "Levi, Kamen Petrov"
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "id": 25417871,
+     "title": "MC38 Literature, Cell-Bank and Marker-Expression Audit for Claude Conjectures #290",
+     "creators": [
+      "Privette, Scott"
+     ],
+     "date": "2026-12-19"
+    },
+    {
+     "id": 25368024,
+     "title": "Independent Verifications of Claude Conjectures (Catalog I: 16 Conjectures — #4, #5, #20, #27, #28, #29, #30, #48, #63, ",
+     "creators": [
+      "Robinson, Andrew"
+     ],
+     "date": "2026-12-18"
+    },
+    {
+     "id": 25403320,
+     "title": "CrimsonZC/conjectures-audit: v1.0-batch1: Independent Computational & Prior-Art Audit of Claude Conjectures (ID-317 & ID",
+     "creators": [
+      "Chen Zha"
+     ],
+     "date": "2026-12-19"
+    },
+    {
+     "id": 25508590,
+     "title": "Claude Conjectures: Independent Raw-Data Verification Leaderboard (100 Audited, 66 Blue/Red Team Reviews)",
+     "creators": [
+      "Pinho, Ricardo"
+     ],
+     "date": "2026-12-22"
+    },
+    {
+     "id": 25463002,
+     "title": "Testing Claude Conjecture #199: do Sukunaarchaeum and relatives read the glutamine codon CAG as glutamate? (code, tables",
+     "creators": [
+      "Levi, Kamen Petrov"
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "id": 25456451,
+     "title": "Comparative genomic evidence for loss of POLE1 and CTF18–RFC components in acariform mites: an independent test of Claud",
+     "creators": [
+      "Levi, Kamen Petrov"
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "id": 25504494,
+     "title": "Testing Claude Conjecture #312: an independent reproduction and stress test of the proposed giant segmented RNA genome i",
+     "creators": [
+      "Levi, Kamen Petrov"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": 25466704,
+     "title": "Claude Conjecture #25: Independent Evolutionary and Raw Ribo-Seq Audit of the Human LINC03112 42-aa Microprotein",
+     "creators": [
+      "Pinho, Ricardo"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": 25470558,
+     "title": "UGC at conserved tryptophan sites in pygmy woodlouse (Trichoniscidae) COI barcodes: an independent test of Claude Conjec",
+     "creators": [
+      "Scholar Scribe Consulting"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": 25465660,
+     "title": "Claude Conjecture #38: Independent 7-Genome and 6.23M-Read Spleen RNA-Seq Replication of Hummingbird MHC-I/CD8 Loss plus",
+     "creators": [
+      "Pinho, Ricardo"
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "id": 25498080,
+     "title": "Anthropic's Conjecture No. 290 — A multichannel audit of MC38 RNA profiles finds stable separation of group D and a mark",
+     "creators": [
+      "Frosio Roncalli, Steeven"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": 25453272,
+     "title": "Testing Claude Conjecture #152: de novo 3–4-bp tandem duplications concentrate at indel hotspots and convergent gene end",
+     "creators": [
+      "Levi, Kamen Petrov"
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "id": 25387903,
+     "title": "Inverse Partition Bounds, Protocol-versus-Execution Audit, and Three-Valued Computational Reproducibility of Claude Conj",
+     "creators": [
+      "Kawasaki, Satoshi"
+     ],
+     "date": "2026-12-18"
+    },
+    {
+     "id": 25465999,
+     "title": "Claude Conjecture #111: Independent 56.5-Gb Raw-Data Replication of Common Hippo Heavy-Chain-Only IgG (CH1 Deletion) plu",
+     "creators": [
+      "Pinho, Ricardo"
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "id": 25461482,
+     "title": "An independent computational test of Claude Conjecture #158: Moeniiplasma-related genes in Pezizales mitochondrial DNA (",
+     "creators": [
+      "Levi, Kamen Petrov"
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "id": 25447359,
+     "title": "Testing Claude Conjecture #152: de novo 3-4-bp tandem duplications at indel hotspots and convergent gene ends (code, tab",
+     "creators": [
+      "Levi, Kamen Petrov"
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "id": 25456345,
+     "title": "Comparative genomic evidence for loss of POLE1 and CTF18-RFC components in acariform mites: an independent test of Claud",
+     "creators": [
+      "Levi, Kamen Petrov"
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "id": 25455121,
+     "title": "ID 266 replication: code, frozen protocols, hashes and results for a test of a conjectured whole-turn length preference ",
+     "creators": [
+      "Islam, Md Rashadul"
+     ],
+     "date": "2026-12-20"
+    }
+   ]
+  }
+ },
+ "europepmc": {
+  "epmc_cc.json": {
+   "query": "\"Claude Conjecture\" OR \"Claude Conjectures\"",
+   "http": 200,
+   "hitCount": 1,
+   "titles": [
+    "From 270 Claude Conjectures to Eight Questions for Cancer Genetics"
+   ]
+  },
+  "epmc_upf31.json": {
+   "query": "Upf31",
+   "http": 200,
+   "hitCount": 6,
+   "titles": [
+    "Evolution of a Plasmid Regulatory Circuit Ameliorates Plasmid Fitness Cost.",
+    "Evolution of a Plasmid Regulatory Circuit Ameliorates Plasmid Fitness Cost",
+    "The plasmid-host fitness landscape: a new paradigm for predicting the fate of mobile resistance.",
+    "Drosophila Upf1 and Upf2 loss of function inhibits cell growth and causes animal death in a Upf3-independent manner.",
+    "Dynamic Epigenetic Changes during a Relapse and Recovery Cycle in Myalgic Encephalomyelitis/Chronic Fatigue Syndrome.",
+    "The RNA helicase UPF1 associates with mRNAs co-transcriptionally and is required for the release of mRNAs from gene loci"
+   ]
+  },
+  "epmc_upf31_methylation.json": {
+   "query": "\"Upf31\" AND methylation",
+   "http": 200,
+   "hitCount": 4,
+   "titles": [
+    "Evolution of a Plasmid Regulatory Circuit Ameliorates Plasmid Fitness Cost.",
+    "Evolution of a Plasmid Regulatory Circuit Ameliorates Plasmid Fitness Cost",
+    "Dynamic Epigenetic Changes during a Relapse and Recovery Cycle in Myalgic Encephalomyelitis/Chronic Fatigue Syndrome.",
+    "The RNA helicase UPF1 associates with mRNAs co-transcriptionally and is required for the release of mRNAs from gene loci"
+   ]
+  },
+  "epmc_cc_129.json": {
+   "query": "\"Claude Conjectures\" AND 129",
+   "http": 200,
+   "hitCount": 0,
+   "titles": []
+  },
+  "epmc_incp1_upf31.json": {
+   "query": "\"IncP-1\" AND upf31",
+   "http": 200,
+   "hitCount": 2,
+   "titles": [
+    "Evolution of a Plasmid Regulatory Circuit Ameliorates Plasmid Fitness Cost.",
+    "Evolution of a Plasmid Regulatory Circuit Ameliorates Plasmid Fitness Cost"
+   ]
+  }
+ },
+ "openalex": {
+  "oa_cc_129.json": {
+   "query": "Claude Conjectures 129",
+   "http": 200,
+   "count": 9524,
+   "titles": [
+    "Certified even-case values for the Frankl/Balogh–Linz–Patkós t-intersecting k-Sperner conjecture: (9,3,2)=120 and (9,3,3",
+    "An analogue of Dubrovin’s conjecture",
+    "Gamma classes and quantum cohomology of Fano manifolds: Gamma conjectures",
+    "Vasconcelos’ conjecture on the conormal module",
+    "On the motivic Higman conjecture",
+    "Tutte's first colour-cycle conjecture",
+    "Self-Reciprocal Irreducible Polynomials of Small Order: A Disproof of Conjecture 1 of Herendi and Major's Using Irreduci",
+    "Quadratic critical-value conjectures for mixed seven-Bessel moments",
+    "The Jespers-Van Oystaeyen conjecture",
+    "Bridge trisections in ℂℙ2 and the Thom conjecture"
+   ]
+  },
+  "oa_upf31_methylation.json": {
+   "query": "Upf31 methylation",
+   "http": 200,
+   "count": 1,
+   "titles": [
+    "Evolution of a Plasmid Regulatory Circuit Ameliorates Plasmid Fitness Cost"
+   ]
+  },
+  "oa_upf31_incp1.json": {
+   "query": "Upf31 IncP-1",
+   "http": 200,
+   "count": 3,
+   "titles": [
+    "Evolution of a Plasmid Regulatory Circuit Ameliorates Plasmid Fitness Cost",
+    "Not So Mosaic After All? The Core Genomes of IncP-1 Plasmids Evolve Predominantly Through Vertical Transmission",
+    "The plasmid-host fitness landscape: a new paradigm for predicting the fate of mobile resistance"
+   ]
+  }
+ }
+}

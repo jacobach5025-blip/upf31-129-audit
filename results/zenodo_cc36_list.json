@@ -1,0 +1,293 @@
+[
+ {
+  "id": 25456726,
+  "title": "Independent Primary-Data Audit of 46 'Claude Conjectures'",
+  "creators": [
+   "Hubbs, Jed"
+  ],
+  "description_len": 726
+ },
+ {
+  "id": 25415476,
+  "title": "Independent Raw-Data Verification and Methodological Boundary Notes on Selected Conjectures",
+  "creators": [
+   "Jiang, Hanyu",
+   "Yue, Xiao (Michael)"
+  ],
+  "description_len": 764
+ },
+ {
+  "id": 25407498,
+  "title": "conjectures-audit: a metadata measurement of Anthropic's Claude Conjectures",
+  "creators": [
+   "Ruvalcaba, Cristian",
+   "Saluca Agentic AI Research Team"
+  ],
+  "description_len": 2337
+ },
+ {
+  "id": 25376308,
+  "title": "vanshjain-88/Conjecture_audit: v1.0: Independent check of Claude Conjecture #229",
+  "creators": [
+   "Jain, Vansh"
+  ],
+  "description_len": 7638
+ },
+ {
+  "id": 25467103,
+  "title": "Frozen audit materials for a claim–evidence audit of Anthropic's Claude Conjectures catalogue (snapshot of 18 December 2026, identifiers 1–284)",
+  "creators": [
+   "Liu, Yanfeng"
+  ],
+  "description_len": 820
+ },
+ {
+  "id": 25463414,
+  "title": "Independent computational check of Claude Conjecture #199: is the glutamine codon CAG read mainly as glutamate in Sukunaarchaeum and its relatives?",
+  "creators": [
+   "Levi, Kamen Petrov"
+  ],
+  "description_len": 2653
+ },
+ {
+  "id": 25461916,
+  "title": "An independent computational test of Claude Conjecture #158: Moeniiplasma-related genes in Pezizales mitochondrial DNA",
+  "creators": [
+   "Levi, Kamen Petrov"
+  ],
+  "description_len": 5875
+ },
+ {
+  "id": 25417871,
+  "title": "MC38 Literature, Cell-Bank and Marker-Expression Audit for Claude Conjectures #290",
+  "creators": [
+   "Privette, Scott"
+  ],
+  "description_len": 343
+ },
+ {
+  "id": 25368024,
+  "title": "Independent Verifications of Claude Conjectures (Catalog I: 16 Conjectures — #4, #5, #20, #27, #28, #29, #30, #48, #63, #66, #67, #72, #152, #233, #281, #290)",
+  "creators": [
+   "Robinson, Andrew"
+  ],
+  "description_len": 411
+ },
+ {
+  "id": 25403320,
+  "title": "CrimsonZC/conjectures-audit: v1.0-batch1: Independent Computational & Prior-Art Audit of Claude Conjectures (ID-317 & ID-163)",
+  "creators": [
+   "Chen Zha"
+  ],
+  "description_len": 782
+ },
+ {
+  "id": 25508590,
+  "title": "Claude Conjectures: Independent Raw-Data Verification Leaderboard (100 Audited, 66 Blue/Red Team Reviews)",
+  "creators": [
+   "Pinho, Ricardo"
+  ],
+  "description_len": 825
+ },
+ {
+  "id": 25463002,
+  "title": "Testing Claude Conjecture #199: do Sukunaarchaeum and relatives read the glutamine codon CAG as glutamate? (code, tables and revised report)",
+  "creators": [
+   "Levi, Kamen Petrov"
+  ],
+  "description_len": 428
+ },
+ {
+  "id": 25456451,
+  "title": "Comparative genomic evidence for loss of POLE1 and CTF18–RFC components in acariform mites: an independent test of Claude Conjecture #235",
+  "creators": [
+   "Levi, Kamen Petrov"
+  ],
+  "description_len": 2814
+ },
+ {
+  "id": 25504494,
+  "title": "Testing Claude Conjecture #312: an independent reproduction and stress test of the proposed giant segmented RNA genome in marine plankton (code, tables and manuscript)",
+  "creators": [
+   "Levi, Kamen Petrov"
+  ],
+  "description_len": 725
+ },
+ {
+  "id": 25466704,
+  "title": "Claude Conjecture #25: Independent Evolutionary and Raw Ribo-Seq Audit of the Human LINC03112 42-aa Microprotein",
+  "creators": [
+   "Pinho, Ricardo"
+  ],
+  "description_len": 664
+ },
+ {
+  "id": 25470558,
+  "title": "UGC at conserved tryptophan sites in pygmy woodlouse (Trichoniscidae) COI barcodes: an independent test of Claude Conjecture 89",
+  "creators": [
+   "Scholar Scribe Consulting"
+  ],
+  "description_len": 2140
+ },
+ {
+  "id": 25465660,
+  "title": "Claude Conjecture #38: Independent 7-Genome and 6.23M-Read Spleen RNA-Seq Replication of Hummingbird MHC-I/CD8 Loss plus Ancestral NLRC5 (>92% Deletion) and TAPBPR Loss",
+  "creators": [
+   "Pinho, Ricardo"
+  ],
+  "description_len": 983
+ },
+ {
+  "id": 25498080,
+  "title": "Anthropic's Conjecture No. 290 — A multichannel audit of MC38 RNA profiles finds stable separation of group D and a marker-dependent cluster count",
+  "creators": [
+   "Frosio Roncalli, Steeven"
+  ],
+  "description_len": 1676
+ },
+ {
+  "id": 25453272,
+  "title": "Testing Claude Conjecture #152: de novo 3–4-bp tandem duplications concentrate at indel hotspots and convergent gene ends across cohorts, with independent long-read evidence of maternal origin outside Iceland",
+  "creators": [
+   "Levi, Kamen Petrov"
+  ],
+  "description_len": 2479
+ },
+ {
+  "id": 25387903,
+  "title": "Inverse Partition Bounds, Protocol-versus-Execution Audit, and Three-Valued Computational Reproducibility of Claude Conjectures #188 (v3)",
+  "creators": [
+   "Kawasaki, Satoshi"
+  ],
+  "description_len": 4032
+ },
+ {
+  "id": 25465999,
+  "title": "Claude Conjecture #111: Independent 56.5-Gb Raw-Data Replication of Common Hippo Heavy-Chain-Only IgG (CH1 Deletion) plus Germline Cys47 / Lone-Cys CDR3 Discovery",
+  "creators": [
+   "Pinho, Ricardo"
+  ],
+  "description_len": 946
+ },
+ {
+  "id": 25461482,
+  "title": "An independent computational test of Claude Conjecture #158: Moeniiplasma-related genes in Pezizales mitochondrial DNA (code, tables and manuscript)",
+  "creators": [
+   "Levi, Kamen Petrov"
+  ],
+  "description_len": 1475
+ },
+ {
+  "id": 25447359,
+  "title": "Testing Claude Conjecture #152: de novo 3-4-bp tandem duplications at indel hotspots and convergent gene ends (code, tables and manuscript)",
+  "creators": [
+   "Levi, Kamen Petrov"
+  ],
+  "description_len": 605
+ },
+ {
+  "id": 25456345,
+  "title": "Comparative genomic evidence for loss of POLE1 and CTF18-RFC components in acariform mites: an independent test of Claude Conjecture #235 (code, tables and manuscript)",
+  "creators": [
+   "Levi, Kamen Petrov"
+  ],
+  "description_len": 1064
+ },
+ {
+  "id": 25455121,
+  "title": "ID 266 replication: code, frozen protocols, hashes and results for a test of a conjectured whole-turn length preference in bacterial divergent spacers",
+  "creators": [
+   "Islam, Md Rashadul"
+  ],
+  "description_len": 603
+ },
+ {
+  "id": 25406942,
+  "title": "Predicciones de un marco de pérdida y regreso de rasgos sobre dos conjeturas de Claude Conjectures",
+  "creators": [
+   "Valle Arrizon, Gonzalo"
+  ],
+  "description_len": 1091
+ },
+ {
+  "id": 25466706,
+  "title": "Claude Conjecture #26: Independent WT/KO RNA-Seq, Direct-RNA, and Ribo-Seq Audit of Human RNase L mRNA Religation",
+  "creators": [
+   "Pinho, Ricardo"
+  ],
+  "description_len": 717
+ },
+ {
+  "id": 25428438,
+  "title": "A bulge-helix-bulge test of the splicing alternative to Claude Conjecture 29",
+  "creators": [
+   "Abi-Farah, Bassem"
+  ],
+  "description_len": 3283
+ },
+ {
+  "id": 25577643,
+  "title": "Agentic Multimodal Triage and Stoichiometry-Checked Pre-Screening of Open Biological Conjectures",
+  "creators": [
+   "Sohail, Amjad Bashir"
+  ],
+  "description_len": 1798
+ },
+ {
+  "id": 25404845,
+  "title": "Independent NCBI Genomic Audit of Solirubrobacterales GAA Decoding (txid588673, 1,621 Assemblies)",
+  "creators": [
+   "Barceló García, Daniel"
+  ],
+  "description_len": 977
+ },
+ {
+  "id": 25462059,
+  "title": "Independent Raw-Data RNA-Level Confirmation of Claude Conjecture 297 (Limulus polyphemus Inter-Chromosomal BTB-Zinc-Finger Trans-Splicing)",
+  "creators": [
+   "Pinho, Ricardo"
+  ],
+  "description_len": 1080
+ },
+ {
+  "id": 25485138,
+  "title": "De la conjetura genómica a la exclusión jurídica: Claude Conjectures y la tutela preventiva frente al uso adverso de hipótesis biológicas no validadas en el derecho argentino",
+  "creators": [
+   "Montaperto, José Luis"
+  ],
+  "description_len": 2990
+ },
+ {
+  "id": 25521679,
+  "title": "Can Biology Exist Without Physics?  -  270 conjectures by pattern. Dozens upon dozens of patents by principle. And the unattainable dream of an AI that forgets Nature cannot be put into an algorithm.",
+  "creators": [
+   "menicocci, quintilio",
+   "Claude"
+  ],
+  "description_len": 2863
+ },
+ {
+  "id": 25409141,
+  "title": "Direct Genomic, Catalytic-Site, Wobble-U34, Walker-A P-Loop, and Public Metaproteomics Audit of Coupled GAA and AAA Codon Usage in Solirubrobacterales (Follow-Up to Conjectures genome-gazing/4 and genome-gazing/127)",
+  "creators": [
+   "Barceló García, Daniel"
+  ],
+  "description_len": 3575
+ },
+ {
+  "id": 25638738,
+  "title": "Independent retest of seven AI-generated conjectures in archaeal tRNA, intron and mobile-element biology",
+  "creators": [
+   "Pearson, Michael David"
+  ],
+  "description_len": 6839
+ },
+ {
+  "id": 25502191,
+  "title": "DeHoLTZ v22.3 — an AI-assisted scientific calculator on a zero-parameter deterministic derivation database from one lacunary seed, ∑ cos(π (√2)ⁿ τ)/2ⁿ, with dS/dτ > 0 as a theorem",
+  "creators": [
+   "jacobson, Mark"
+  ],
+  "description_len": 519283
+ }
+]

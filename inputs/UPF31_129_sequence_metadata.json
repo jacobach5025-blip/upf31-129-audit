@@ -1,0 +1,53 @@
+{
+ "upf31": {
+  "accession": "AMR82478.1",
+  "locus_tag": "A2G96_31905",
+  "length": 224,
+  "sha256": "b2ce5a327b7d0f0ab2e2171d9cb236ad81d554d94d728e16f3597e0d1023d6e9",
+  "source": "CP014846.1 complement(17491..18165), translation identical"
+ },
+ "operator_window": {
+  "source": "CP014846.1 18190..18229 (40 bp)",
+  "plus_5to3": "ACTTGGCCAGCATCGTCAGAAATGGCGATGCTGTCAAGGA",
+  "minus_5to3": "TCCTTGACAGCATCGCCATTTCTGACGATGCTGGCCAAGT",
+  "operator": "ATCGTCAGAAATGGCGAT",
+  "operator_pos_in_window_1based": "12..29",
+  "operator_center_in_window": 20.5,
+  "base15_plus": {
+   "window_pos": 35,
+   "base": "C",
+   "genome_pos": 18224
+  },
+  "base15_minus": {
+   "window_pos": 35,
+   "base": "C",
+   "genome_pos": 18195,
+   "plus_strand_base": "G"
+  },
+  "spacer_after_operator_bp": 5,
+  "center_to_base15_bp": 14.5,
+  "gc": 0.525,
+  "sha256": "250bccffaeba43d6d4d0b081d5b0ce4395fd73510056519714b4488a71a627b8"
+ },
+ "scrambled_window": {
+  "rule": "same base composition shuffle (random.Random seed=1); checks: no ATCG.{10}CGAT, no shared substring >=7 nt, no homopolymer >=5",
+  "plus_5to3": "GTACGGGGAGCAGAATCTGAAGGACTATTCCGCTTCCGAA",
+  "minus_5to3": "TTCGGAAGCGGAATAGTCCTTCAGATTCTGCTCCCCGTAC",
+  "gc": 0.525,
+  "identity_to_operator_window": 16,
+  "sha256": "670c24979c5ff3f978714767d4718feb9474a0e45641a2eb6f6111b0fefd71ad"
+ },
+ "checks": {
+  "upf_len_224": true,
+  "operator_in_window": true,
+  "base15_plus_C": true,
+  "base15_minus_C": true,
+  "minus_is_rc": true,
+  "scrambled_composition_match": true
+ },
+ "jobs": {
+  "af3_upf31_129_operator_complex_40bp.json": "UPF31_129_operator_complex_40bp",
+  "af3_upf31_129_scrambled_complex_40bp.json": "UPF31_129_scrambled_complex_40bp",
+  "af3_upf31_129_monomer_notemplate.json": "UPF31_129_monomer_notemplate"
+ }
+}

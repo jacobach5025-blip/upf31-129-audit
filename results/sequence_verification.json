@@ -1,0 +1,454 @@
+{
+ "upf31": {
+  "accession": "AMR82478.1",
+  "locus_tag": "A2G96_31905",
+  "length": 224,
+  "seq_sha256": "b2ce5a327b7d0f0ab2e2171d9cb236ad81d554d94d728e16f3597e0d1023d6e9",
+  "residues_92_95": "DPPY",
+  "residues_185_186": "FR"
+ },
+ "CP014846": {
+  "accession": "CP014846.1",
+  "length": 60711,
+  "organism": "Cupriavidus nantongensis",
+  "plasmid": "Cupriavidus nantongensis strain X1 plasmid, complete sequence",
+  "upf31_location": "17491..18165 (-1)",
+  "locus_tag": "A2G96_31905",
+  "translation_equals_AMR82478.1": true,
+  "translation_len": 224,
+  "n_operators": 16,
+  "operators": [
+   {
+    "start_1based": 11099,
+    "end_1based": 11116,
+    "seq": "ATCGTGGATGCTGTCGAT",
+    "center_1based": 11107.5,
+    "base15_plus": {
+     "pos": 11122,
+     "base": "G"
+    },
+    "base15_minus": {
+     "pos": 11093,
+     "base": "G"
+    }
+   },
+   {
+    "start_1based": 18201,
+    "end_1based": 18218,
+    "seq": "ATCGTCAGAAATGGCGAT",
+    "center_1based": 18209.5,
+    "base15_plus": {
+     "pos": 18224,
+     "base": "C"
+    },
+    "base15_minus": {
+     "pos": 18195,
+     "base": "C"
+    }
+   },
+   {
+    "start_1based": 18245,
+    "end_1based": 18262,
+    "seq": "ATCGCCAGGAACGGCGAT",
+    "center_1based": 18253.5,
+    "base15_plus": {
+     "pos": 18268,
+     "base": "C"
+    },
+    "base15_minus": {
+     "pos": 18239,
+     "base": "A"
+    }
+   },
+   {
+    "start_1based": 30763,
+    "end_1based": 30780,
+    "seq": "ATCGGTCAGGGCGGCGAT",
+    "center_1based": 30771.5,
+    "base15_plus": {
+     "pos": 30786,
+     "base": "C"
+    },
+    "base15_minus": {
+     "pos": 30757,
+     "base": "G"
+    }
+   },
+   {
+    "start_1based": 34679,
+    "end_1based": 34696,
+    "seq": "ATCGCCACCTTTGACGAT",
+    "center_1based": 34687.5,
+    "base15_plus": {
+     "pos": 34702,
+     "base": "G"
+    },
+    "base15_minus": {
+     "pos": 34673,
+     "base": "A"
+    }
+   },
+   {
+    "start_1based": 34711,
+    "end_1based": 34728,
+    "seq": "ATCGCCAGTTCCGACGAT",
+    "center_1based": 34719.5,
+    "base15_plus": {
+     "pos": 34734,
+     "base": "C"
+    },
+    "base15_minus": {
+     "pos": 34705,
+     "base": "C"
+    }
+   },
+   {
+    "start_1based": 34757,
+    "end_1based": 34774,
+    "seq": "ATCGCCGCTTCTGACGAT",
+    "center_1based": 34765.5,
+    "base15_plus": {
+     "pos": 34780,
+     "base": "C"
+    },
+    "base15_minus": {
+     "pos": 34751,
+     "base": "A"
+    }
+   },
+   {
+    "start_1based": 38125,
+    "end_1based": 38142,
+    "seq": "ATCGCCAGAAACGACGAT",
+    "center_1based": 38133.5,
+    "base15_plus": {
+     "pos": 38148,
+     "base": "G"
+    },
+    "base15_minus": {
+     "pos": 38119,
+     "base": "A"
+    }
+   },
+   {
+    "start_1based": 38153,
+    "end_1based": 38170,
+    "seq": "ATCGTCAAAGCCGACGAT",
+    "center_1based": 38161.5,
+    "base15_plus": {
+     "pos": 38176,
+     "base": "G"
+    },
+    "base15_minus": {
+     "pos": 38147,
+     "base": "A"
+    }
+   },
+   {
+    "start_1based": 38197,
+    "end_1based": 38214,
+    "seq": "ATCGCCGGAAACGACGAT",
+    "center_1based": 38205.5,
+    "base15_plus": {
+     "pos": 38220,
+     "base": "G"
+    },
+    "base15_minus": {
+     "pos": 38191,
+     "base": "C"
+    }
+   },
+   {
+    "start_1based": 38243,
+    "end_1based": 38260,
+    "seq": "ATCGCCAGGAATGGCGAT",
+    "center_1based": 38251.5,
+    "base15_plus": {
+     "pos": 38266,
+     "base": "C"
+    },
+    "base15_minus": {
+     "pos": 38237,
+     "base": "A"
+    }
+   },
+   {
+    "start_1based": 44945,
+    "end_1based": 44962,
+    "seq": "ATCGCCATTTCTGACGAT",
+    "center_1based": 44953.5,
+    "base15_plus": {
+     "pos": 44968,
+     "base": "C"
+    },
+    "base15_minus": {
+     "pos": 44939,
+     "base": "A"
+    }
+   },
+   {
+    "start_1based": 44973,
+    "end_1based": 44990,
+    "seq": "ATCGCCATCTACAGCGAT",
+    "center_1based": 44981.5,
+    "base15_plus": {
+     "pos": 44996,
+     "base": "C"
+    },
+    "base15_minus": {
+     "pos": 44967,
+     "base": "A"
+    }
+   },
+   {
+    "start_1based": 59586,
+    "end_1based": 59603,
+    "seq": "ATCGCCGCATCCGACGAT",
+    "center_1based": 59594.5,
+    "base15_plus": {
+     "pos": 59609,
+     "base": "C"
+    },
+    "base15_minus": {
+     "pos": 59580,
+     "base": "A"
+    }
+   },
+   {
+    "start_1based": 59635,
+    "end_1based": 59652,
+    "seq": "ATCGCCATTTCCGGCGAT",
+    "center_1based": 59643.5,
+    "base15_plus": {
+     "pos": 59658,
+     "base": "C"
+    },
+    "base15_minus": {
+     "pos": 59629,
+     "base": "A"
+    }
+   },
+   {
+    "start_1based": 59673,
+    "end_1based": 59690,
+    "seq": "ATCGCCAGTTCCGACGAT",
+    "center_1based": 59681.5,
+    "base15_plus": {
+     "pos": 59696,
+     "base": "C"
+    },
+    "base15_minus": {
+     "pos": 59667,
+     "base": "A"
+    }
+   }
+  ],
+  "n_base15_C_plus": 11,
+  "n_base15_C_minus": 3,
+  "operator_array_near_upf31": [
+   18201,
+   18245
+  ],
+  "operator_spacings_all": [
+   7102,
+   44,
+   12518,
+   3916,
+   32,
+   46,
+   3368,
+   28,
+   44,
+   46,
+   6702,
+   28,
+   14613,
+   49,
+   38
+  ],
+  "chosen_operator": {
+   "start_1based": 18201,
+   "end_1based": 18218,
+   "seq": "ATCGTCAGAAATGGCGAT",
+   "center_1based": 18209.5,
+   "base15_plus": {
+    "pos": 18224,
+    "base": "C"
+   },
+   "base15_minus": {
+    "pos": 18195,
+    "base": "C"
+   }
+  },
+  "chosen_operator_distance_to_start_codon": 36,
+  "second_operator_18245": {
+   "start_1based": 18245,
+   "end_1based": 18262,
+   "seq": "ATCGCCAGGAACGGCGAT",
+   "center_1based": 18253.5,
+   "base15_plus": {
+    "pos": 18268,
+    "base": "C"
+   },
+   "base15_minus": {
+    "pos": 18239,
+    "base": "A"
+   }
+  }
+ },
+ "window_18190_18229": {
+  "plus_5to3": "ACTTGGCCAGCATCGTCAGAAATGGCGATGCTGTCAAGGA",
+  "minus_5to3": "TCCTTGACAGCATCGCCATTTCTGACGATGCTGGCCAAGT",
+  "length": 40,
+  "operator_offset_1based": 12,
+  "operator_in_window": "ATCGTCAGAAATGGCGAT",
+  "base15_plus_pos_in_window": 35,
+  "base15_plus_base": "C",
+  "base15_minus_pos_in_window": 35,
+  "base15_minus_base": "C",
+  "base15_minus_plus_coord": 18195,
+  "base15_minus_plus_strand_base": "G",
+  "spacer_between_operator_end_and_base15": 5,
+  "center_to_base15_bp": 14.5,
+  "turns_at_34.3deg_per_bp": 1.382,
+  "axial_rise_A_at_3_4A_per_bp": 49.3,
+  "gc": 0.525,
+  "composition": {
+   "A": 11,
+   "C": 9,
+   "G": 12,
+   "T": 8
+  }
+ },
+ "pBP136_NZ_OR146256.1": {
+  "accession": "NZ_OR146256.1",
+  "length": 42389,
+  "upf31_location": "15812..16486 (1)",
+  "upf31_protein_id": [
+   "WP_011666394.1"
+  ],
+  "upf31_len": 224,
+  "upf31_185_186": "FR",
+  "identity_to_AMR82478": 89.7,
+  "n_operators": 16,
+  "operator_starts": [
+   3727,
+   13250,
+   15712,
+   17467,
+   17514,
+   17553,
+   17602,
+   31763,
+   31800,
+   31835,
+   38990,
+   39034,
+   39062,
+   42136,
+   42179,
+   42211
+  ],
+  "n_base15_C_plus": 4,
+  "n_base15_C_minus": 7,
+  "operators_upstream_of_upf31": [
+   15712
+  ]
+ },
+ "motifs": {
+  "DPPY_92_95": "DPPY",
+  "DPPY_count": 1,
+  "context_92": "REFVYVDPPYVMDSRRG",
+  "Y3_K7_D50": "YKD",
+  "first_15": "MRYPGGKGGAGVYQT"
+ },
+ "AFDB_AF_A0A142JWL6_F1_v6": {
+  "entry": "AF-A0A142JWL6-F1",
+  "uniprot": "A0A142JWL6",
+  "version": 6,
+  "model_len": 224,
+  "plddt_mean": 89.78,
+  "plddt_median": 93.38,
+  "frac_ge_90": 0.705,
+  "frac_ge_70": 0.915,
+  "plddt_92_95": [
+   92.7,
+   89.5,
+   83.3,
+   81.1
+  ],
+  "plddt_185_186": [
+   84.2,
+   86.7
+  ],
+  "helix_runs_O_N_i4": [
+   [
+    12,
+    15
+   ],
+   [
+    34,
+    36
+   ],
+   [
+    52,
+    57
+   ],
+   [
+    73,
+    77
+   ],
+   [
+    111,
+    121
+   ],
+   [
+    136,
+    138
+   ],
+   [
+    184,
+    199
+   ],
+   [
+    206,
+    218
+   ]
+  ],
+  "helix_covering_185_186": [
+   [
+    184,
+    199
+   ]
+  ],
+  "template_ids": [
+   "2DPM",
+   "2G1P",
+   "4RTQ",
+   "1YF3"
+  ],
+  "template_origin": "reference database",
+  "template_rows": [
+   [
+    "2DPM",
+    "PDB",
+    "1"
+   ],
+   [
+    "2G1P",
+    "PDB",
+    "2"
+   ],
+   [
+    "4RTQ",
+    "PDB",
+    "3"
+   ],
+   [
+    "1YF3",
+    "PDB",
+    "4"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,49 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+This licence applies to the manuscript (MANUSCRIPT.md, MANUSCRIPT_KO.pdf), the
+derived results (results/), the figures (figures/) and the AF3 input JSON files
+(inputs/) to the extent they are authored works of the author.
+
+Copyright (c) 2026 Gilboda (@gilboda1). Version 1.0.0 (local preprint build,
+not released), 2026-12-28.
+업데이트: 2026-12-28 11:20 KST
+
+You are free to:
+  • Share — copy and redistribute the material in any medium or format
+  • Adapt — remix, transform, and build upon the material for any purpose,
+    even commercially
+
+Under the following terms:
+  • Attribution — You must give appropriate credit, provide a link to the
+    licence, and indicate if changes were made. You may do so in any
+    reasonable manner, but not in any way that suggests the licensor
+    endorses you or your use.
+  • No additional restrictions — You may not apply legal terms or
+    technological measures that legally restrict others from doing anything
+    the licence permits.
+
+No warranties are given. The full legal text of CC BY 4.0 is available at:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+AlphaFold Server output (summary confidence metrics, PAE-derived statistics,
+pLDDT, distances, contacts and orientation/base-15 statistics from the three
+completed complex jobs: UPF31_129_operator_complex_40bp, seed 129001;
+UPF31_129_operator_40bp_notemplate, seed 129004; and
+UPF31_129_scrambled_complex_40bp, seed 129002; 5 models each, 15 models in
+total) is NOT relicensed under CC BY 4.0: it remains subject to the AlphaFold
+Server Output Terms of Use (terms_of_use.md;
+https://alphafoldserver.com/output-terms). No AF3 output coordinates (mmCIF),
+full-data JSON, PAE matrices or MSAs are redistributed in this package.
+
+Public database records cited (UniProt/UniParc, InterPro, AlphaFold DB, RCSB
+PDB, NCBI RefSeq/GenBank) remain subject to their providers' terms and are not
+relicensed here.
+
+Suggested attribution:
+  Gilboda (@gilboda1), Ph.D. "Independent computational audit of Claude
+  Conjecture #129 — IncP-1 plasmid repressor Upf31: operator / base-15
+  geometry, a three-job (15-model) AlphaFold 3 operator-versus-scrambled DNA
+  test with a template-free control, and the distance to the catalytic DPPY
+  loop."
+  Version 1.0.0 (local preprint build, not released; DOI pending), 2026-12-28
+  (업데이트: 2026-12-28 11:20 KST); ORCID 0009-0007-7658-6561.

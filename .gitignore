@@ -1,0 +1,28 @@
+# --- Large raw inputs (not redistributed; AlphaFold Server Output Terms of Use)
+*.cif
+*.mmcif
+*.a3m
+*.pdb
+*.zip
+full_data_*.json
+summary_confidences_*.json
+af3_operator_complex_40bp/
+af3_scrambled_complex_40bp/
+af3_operator_40bp_notemplate/
+research/
+
+# --- API caches / raw data not redistributed
+data/
+research_data/
+
+# --- Python / OS / caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# --- temporary
+*.tmp
+~$*
+*.log

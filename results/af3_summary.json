@@ -1,0 +1,1675 @@
+{
+ "update": "2026-12-28 11:20 KST",
+ "ranges": {
+  "op": {
+   "iptm": [
+    0.35,
+    0.36
+   ],
+   "ptm": [
+    0.76,
+    0.77
+   ],
+   "ranking_score": [
+    0.46,
+    0.47
+   ],
+   "pair_iptm_AB": [
+    0.34,
+    0.35
+   ],
+   "pair_iptm_AC": [
+    0.33,
+    0.35
+   ],
+   "pair_iptm_BC": [
+    0.4,
+    0.44
+   ],
+   "pae_min_A_to_DNA": [
+    5.4,
+    5.79
+   ],
+   "pae_min_DNA_to_A": [
+    9.38,
+    10.4
+   ],
+   "pae_min_A_to_B": [
+    5.4,
+    5.82
+   ],
+   "pae_min_A_to_C": [
+    5.44,
+    5.84
+   ],
+   "pae_min_B_to_A": [
+    9.38,
+    10.61
+   ],
+   "pae_min_C_to_A": [
+    9.39,
+    10.4
+   ],
+   "pae_min_B_to_C": [
+    1.35,
+    1.45
+   ],
+   "pae_min_C_to_B": [
+    1.32,
+    1.53
+   ],
+   "plddt_A_all": [
+    88.74,
+    90.13
+   ],
+   "plddt_A_CA": [
+    92.18,
+    93.45
+   ],
+   "plddt_B": [
+    58.59,
+    62.96
+   ],
+   "plddt_C": [
+    58.74,
+    62.05
+   ],
+   "plddt_DNA": [
+    58.66,
+    62.51
+   ],
+   "plddt_helix_184_199": [
+    79.84,
+    81.4
+   ],
+   "plddt_DPPY_92_95": [
+    88.87,
+    92.32
+   ],
+   "plddt_F185": [
+    74.41,
+    76.67
+   ],
+   "plddt_R186": [
+    68.49,
+    71.8
+   ],
+   "plddt_D92": [
+    92.44,
+    93.66
+   ],
+   "contacts_lt4_AB": [
+    54.0,
+    79.0
+   ],
+   "contacts_lt4_AC": [
+    65.0,
+    97.0
+   ],
+   "contacts_lt4_total": [
+    119.0,
+    170.0
+   ],
+   "contacts_lt2": [
+    5.0,
+    11.0
+   ],
+   "contacts_lt15": [
+    2.0,
+    5.0
+   ],
+   "min_atom_dist_A_DNA": [
+    0.61,
+    1.33
+   ],
+   "n_contact_res": [
+    15.0,
+    17.0
+   ],
+   "n_contact_operator": [
+    50.0,
+    81.0
+   ],
+   "n_contact_outside": [
+    69.0,
+    115.0
+   ],
+   "d_F185_DNA": [
+    2.23,
+    2.51
+   ],
+   "d_R186_DNA": [
+    3.24,
+    3.61
+   ],
+   "d_FR_DNA": [
+    2.23,
+    2.51
+   ],
+   "d_DPPY_B35": [
+    11.34,
+    85.66
+   ],
+   "d_DPPY_C6": [
+    22.65,
+    85.59
+   ],
+   "d_DPPY_B35_base": [
+    17.35,
+    85.67
+   ],
+   "d_DPPY_C6_base": [
+    22.65,
+    85.59
+   ],
+   "d_D92_B35_base": [
+    18.66,
+    85.67
+   ],
+   "d_D92_C6_base": [
+    22.93,
+    85.59
+   ],
+   "d_B35_C6": [
+    2.73,
+    2.8
+   ],
+   "d_DPPY_C35": [
+    10.55,
+    90.84
+   ],
+   "d_DPPY_C35_base": [
+    16.62,
+    91.37
+   ],
+   "d_D92_C35_base": [
+    17.85,
+    91.69
+   ],
+   "d_C35_B6": [
+    2.7,
+    2.92
+   ],
+   "d_DPPY_near_base15": [
+    10.55,
+    12.44
+   ],
+   "d_DPPY_near_base15_base": [
+    16.62,
+    18.35
+   ],
+   "d_D92_near_base15_base": [
+    17.85,
+    20.22
+   ],
+   "d_DPPY_far_base15": [
+    85.66,
+    90.84
+   ],
+   "pae_min_A_to_DNA_entries": [
+    5.4,
+    5.84
+   ],
+   "pae_min_DNA_to_A_entries": [
+    9.38,
+    10.61
+   ],
+   "contact_res_union": [
+    2,
+    10,
+    11,
+    14,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    185,
+    186,
+    188,
+    189,
+    190,
+    192,
+    193,
+    197
+   ],
+   "contact_res_core_all5": [
+    10,
+    11,
+    14,
+    156,
+    157,
+    158,
+    160,
+    185,
+    186,
+    189,
+    190,
+    192,
+    193,
+    197
+   ],
+   "base_contacts_B_union": [
+    12,
+    13,
+    14,
+    15,
+    25,
+    26,
+    27
+   ],
+   "base_contacts_C_union": [
+    12,
+    13,
+    14,
+    15,
+    26
+   ],
+   "F185_base_contacts_union": [
+    "B12(A)",
+    "B13(T)",
+    "C12(A)",
+    "C13(T)"
+   ],
+   "R186_base_contacts_union": [
+    "B27(G)"
+   ],
+   "F185_nucleotide_contacts_union": [
+    "B11(C)",
+    "B12(A)",
+    "B13(T)",
+    "C11(C)",
+    "C12(A)",
+    "C13(T)"
+   ],
+   "R186_nucleotide_contacts_union": [
+    "B26(C)",
+    "B27(G)",
+    "C26(C)",
+    "C27(G)"
+   ],
+   "closest_to_B35_base_union": [
+    [
+     157,
+     "R"
+    ],
+    [
+     209,
+     "E"
+    ]
+   ],
+   "closest_to_B35_all_union": [
+    [
+     157,
+     "R"
+    ],
+    [
+     209,
+     "E"
+    ]
+   ],
+   "orientation_per_model": [
+    "flipped",
+    "forward",
+    "forward",
+    "forward",
+    "forward"
+   ]
+  },
+  "sc": {
+   "iptm": [
+    0.12,
+    0.14
+   ],
+   "ptm": [
+    0.67,
+    0.68
+   ],
+   "ranking_score": [
+    0.26,
+    0.27
+   ],
+   "pair_iptm_AB": [
+    0.04,
+    0.08
+   ],
+   "pair_iptm_AC": [
+    0.04,
+    0.08
+   ],
+   "pair_iptm_BC": [
+    0.33,
+    0.39
+   ],
+   "pae_min_A_to_DNA": [
+    23.13,
+    31.11
+   ],
+   "pae_min_DNA_to_A": [
+    27.14,
+    31.39
+   ],
+   "pae_min_A_to_B": [
+    23.29,
+    31.11
+   ],
+   "pae_min_A_to_C": [
+    23.13,
+    31.23
+   ],
+   "pae_min_B_to_A": [
+    27.28,
+    31.39
+   ],
+   "pae_min_C_to_A": [
+    27.14,
+    31.59
+   ],
+   "pae_min_B_to_C": [
+    1.55,
+    1.7
+   ],
+   "pae_min_C_to_B": [
+    1.58,
+    1.69
+   ],
+   "plddt_A_all": [
+    86.46,
+    87.7
+   ],
+   "plddt_A_CA": [
+    90.43,
+    91.57
+   ],
+   "plddt_B": [
+    55.5,
+    57.55
+   ],
+   "plddt_C": [
+    55.24,
+    58.08
+   ],
+   "plddt_DNA": [
+    55.45,
+    57.82
+   ],
+   "plddt_helix_184_199": [
+    75.93,
+    78.74
+   ],
+   "plddt_DPPY_92_95": [
+    85.36,
+    90.15
+   ],
+   "plddt_F185": [
+    67.95,
+    73.21
+   ],
+   "plddt_R186": [
+    61.99,
+    66.87
+   ],
+   "plddt_D92": [
+    91.26,
+    92.19
+   ],
+   "contacts_lt4_AB": [
+    0.0,
+    41.0
+   ],
+   "contacts_lt4_AC": [
+    0.0,
+    59.0
+   ],
+   "contacts_lt4_total": [
+    0.0,
+    100.0
+   ],
+   "contacts_lt2": [
+    0.0,
+    8.0
+   ],
+   "contacts_lt15": [
+    0.0,
+    3.0
+   ],
+   "min_atom_dist_A_DNA": [
+    0.81,
+    63.95
+   ],
+   "n_contact_res": [
+    0.0,
+    15.0
+   ],
+   "n_contact_operator": [
+    0.0,
+    85.0
+   ],
+   "n_contact_outside": [
+    0.0,
+    60.0
+   ],
+   "d_F185_DNA": [
+    2.48,
+    98.37
+   ],
+   "d_R186_DNA": [
+    3.51,
+    99.46
+   ],
+   "d_FR_DNA": [
+    2.48,
+    98.37
+   ],
+   "d_DPPY_B35": [
+    25.45,
+    208.19
+   ],
+   "d_DPPY_C6": [
+    15.81,
+    204.82
+   ],
+   "d_DPPY_B35_base": [
+    26.29,
+    208.9
+   ],
+   "d_DPPY_C6_base": [
+    20.19,
+    206.89
+   ],
+   "d_D92_B35_base": [
+    26.38,
+    208.9
+   ],
+   "d_D92_C6_base": [
+    20.93,
+    206.89
+   ],
+   "d_B35_C6": [
+    2.9,
+    2.99
+   ],
+   "d_DPPY_C35": [
+    62.28,
+    127.31
+   ],
+   "d_DPPY_C35_base": [
+    63.83,
+    129.81
+   ],
+   "d_D92_C35_base": [
+    68.13,
+    129.81
+   ],
+   "d_C35_B6": [
+    2.86,
+    2.94
+   ],
+   "d_DPPY_near_base15": [
+    25.45,
+    119.43
+   ],
+   "d_DPPY_near_base15_base": [
+    26.29,
+    122.46
+   ],
+   "d_D92_near_base15_base": [
+    26.38,
+    122.46
+   ],
+   "d_DPPY_far_base15": [
+    62.28,
+    208.19
+   ],
+   "pae_min_A_to_DNA_entries": [
+    23.13,
+    31.23
+   ],
+   "pae_min_DNA_to_A_entries": [
+    27.14,
+    31.59
+   ],
+   "contact_res_union": [
+    2,
+    10,
+    11,
+    14,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    185,
+    186,
+    189,
+    190,
+    193,
+    197,
+    201
+   ],
+   "contact_res_core_all5": [],
+   "base_contacts_B_union": [
+    29,
+    30,
+    31,
+    32
+   ],
+   "base_contacts_C_union": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "F185_base_contacts_union": [
+    "B29(T)",
+    "C7(A)",
+    "C8(G)"
+   ],
+   "R186_base_contacts_union": [
+    "B30(C)",
+    "C10(G)"
+   ],
+   "F185_nucleotide_contacts_union": [
+    "B29(T)",
+    "B30(C)",
+    "C7(A)",
+    "C8(G)"
+   ],
+   "R186_nucleotide_contacts_union": [
+    "B30(C)",
+    "B31(C)",
+    "C10(G)"
+   ],
+   "closest_to_B35_base_union": [
+    [
+     82,
+     "A"
+    ],
+    [
+     185,
+     "F"
+    ],
+    [
+     197,
+     "R"
+    ],
+    [
+     201,
+     "K"
+    ],
+    [
+     209,
+     "E"
+    ]
+   ],
+   "closest_to_B35_all_union": [
+    [
+     82,
+     "A"
+    ],
+    [
+     185,
+     "F"
+    ],
+    [
+     197,
+     "R"
+    ],
+    [
+     201,
+     "K"
+    ],
+    [
+     209,
+     "E"
+    ]
+   ],
+   "orientation_per_model": [
+    "none",
+    "none",
+    "none",
+    "none",
+    "none"
+   ]
+  },
+  "opnt": {
+   "iptm": [
+    0.3,
+    0.42
+   ],
+   "ptm": [
+    0.75,
+    0.78
+   ],
+   "ranking_score": [
+    0.42,
+    0.52
+   ],
+   "pair_iptm_AB": [
+    0.28,
+    0.4
+   ],
+   "pair_iptm_AC": [
+    0.29,
+    0.41
+   ],
+   "pair_iptm_BC": [
+    0.4,
+    0.44
+   ],
+   "pae_min_A_to_DNA": [
+    5.47,
+    5.73
+   ],
+   "pae_min_DNA_to_A": [
+    8.31,
+    10.74
+   ],
+   "pae_min_A_to_B": [
+    5.72,
+    6.56
+   ],
+   "pae_min_A_to_C": [
+    5.47,
+    5.73
+   ],
+   "pae_min_B_to_A": [
+    8.31,
+    11.08
+   ],
+   "pae_min_C_to_A": [
+    8.55,
+    10.76
+   ],
+   "pae_min_B_to_C": [
+    1.38,
+    1.5
+   ],
+   "pae_min_C_to_B": [
+    1.37,
+    1.45
+   ],
+   "plddt_A_all": [
+    88.39,
+    88.78
+   ],
+   "plddt_A_CA": [
+    91.89,
+    92.26
+   ],
+   "plddt_B": [
+    57.53,
+    61.32
+   ],
+   "plddt_C": [
+    58.26,
+    60.83
+   ],
+   "plddt_DNA": [
+    57.89,
+    61.08
+   ],
+   "plddt_helix_184_199": [
+    79.49,
+    80.54
+   ],
+   "plddt_DPPY_92_95": [
+    88.14,
+    89.13
+   ],
+   "plddt_F185": [
+    74.12,
+    75.88
+   ],
+   "plddt_R186": [
+    69.34,
+    70.88
+   ],
+   "plddt_D92": [
+    91.72,
+    92.33
+   ],
+   "contacts_lt4_AB": [
+    25.0,
+    81.0
+   ],
+   "contacts_lt4_AC": [
+    41.0,
+    75.0
+   ],
+   "contacts_lt4_total": [
+    100.0,
+    132.0
+   ],
+   "contacts_lt2": [
+    2.0,
+    4.0
+   ],
+   "contacts_lt15": [
+    0.0,
+    2.0
+   ],
+   "min_atom_dist_A_DNA": [
+    1.08,
+    1.94
+   ],
+   "n_contact_res": [
+    12.0,
+    18.0
+   ],
+   "n_contact_operator": [
+    65.0,
+    73.0
+   ],
+   "n_contact_outside": [
+    27.0,
+    66.0
+   ],
+   "d_F185_DNA": [
+    1.67,
+    2.5
+   ],
+   "d_R186_DNA": [
+    2.69,
+    3.0
+   ],
+   "d_FR_DNA": [
+    1.67,
+    2.5
+   ],
+   "d_DPPY_B35": [
+    12.59,
+    91.41
+   ],
+   "d_DPPY_C6": [
+    23.16,
+    91.47
+   ],
+   "d_DPPY_B35_base": [
+    18.25,
+    91.78
+   ],
+   "d_DPPY_C6_base": [
+    23.16,
+    91.47
+   ],
+   "d_D92_B35_base": [
+    19.83,
+    91.99
+   ],
+   "d_D92_C6_base": [
+    24.02,
+    91.83
+   ],
+   "d_B35_C6": [
+    2.78,
+    2.84
+   ],
+   "d_DPPY_C35": [
+    12.86,
+    84.89
+   ],
+   "d_DPPY_C35_base": [
+    18.83,
+    85.83
+   ],
+   "d_D92_C35_base": [
+    19.78,
+    85.83
+   ],
+   "d_C35_B6": [
+    2.72,
+    2.85
+   ],
+   "d_DPPY_near_base15": [
+    12.59,
+    14.6
+   ],
+   "d_DPPY_near_base15_base": [
+    18.25,
+    20.49
+   ],
+   "d_D92_near_base15_base": [
+    19.78,
+    21.58
+   ],
+   "d_DPPY_far_base15": [
+    84.76,
+    91.41
+   ],
+   "pae_min_A_to_DNA_entries": [
+    5.47,
+    6.56
+   ],
+   "pae_min_DNA_to_A_entries": [
+    8.31,
+    11.08
+   ],
+   "contact_res_union": [
+    2,
+    10,
+    11,
+    13,
+    14,
+    155,
+    156,
+    157,
+    158,
+    160,
+    185,
+    186,
+    188,
+    189,
+    190,
+    192,
+    193,
+    197,
+    198
+   ],
+   "contact_res_core_all5": [
+    10,
+    14,
+    155,
+    157,
+    160,
+    185,
+    186,
+    189,
+    193,
+    197
+   ],
+   "base_contacts_B_union": [
+    12,
+    13,
+    14,
+    15,
+    26,
+    27,
+    28
+   ],
+   "base_contacts_C_union": [
+    12,
+    13,
+    14,
+    15,
+    23,
+    25,
+    26,
+    27,
+    28
+   ],
+   "F185_base_contacts_union": [
+    "B12(A)",
+    "B13(T)",
+    "C12(A)",
+    "C13(T)"
+   ],
+   "R186_base_contacts_union": [
+    "B13(T)",
+    "B14(C)",
+    "B27(G)",
+    "B28(A)",
+    "C26(C)",
+    "C27(G)",
+    "C28(A)"
+   ],
+   "F185_nucleotide_contacts_union": [
+    "B11(C)",
+    "B12(A)",
+    "B13(T)",
+    "C11(C)",
+    "C12(A)",
+    "C13(T)"
+   ],
+   "R186_nucleotide_contacts_union": [
+    "B13(T)",
+    "B14(C)",
+    "B27(G)",
+    "B28(A)",
+    "C13(T)",
+    "C26(C)",
+    "C27(G)",
+    "C28(A)"
+   ],
+   "closest_to_B35_base_union": [
+    [
+     157,
+     "R"
+    ],
+    [
+     209,
+     "E"
+    ]
+   ],
+   "closest_to_B35_all_union": [
+    [
+     157,
+     "R"
+    ],
+    [
+     209,
+     "E"
+    ]
+   ],
+   "orientation_per_model": [
+    "forward",
+    "forward",
+    "flipped",
+    "flipped",
+    "flipped"
+   ]
+  }
+ },
+ "comparison": {
+  "iptm": {
+   "op_mean": 0.354,
+   "sc_mean": 0.13,
+   "higher_mean": "op",
+   "direction": 1,
+   "complete_separation": true,
+   "n_models_op_better": 5,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "ptm": {
+   "op_mean": 0.768,
+   "sc_mean": 0.674,
+   "higher_mean": "op",
+   "direction": 1,
+   "complete_separation": true,
+   "n_models_op_better": 5,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "ranking_score": {
+   "op_mean": 0.466,
+   "sc_mean": 0.268,
+   "higher_mean": "op",
+   "direction": 1,
+   "complete_separation": true,
+   "n_models_op_better": 5,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "pair_iptm_AB": {
+   "op_mean": 0.342,
+   "sc_mean": 0.056,
+   "higher_mean": "op",
+   "direction": 1,
+   "complete_separation": true,
+   "n_models_op_better": 5,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "pair_iptm_AC": {
+   "op_mean": 0.34,
+   "sc_mean": 0.058,
+   "higher_mean": "op",
+   "direction": 1,
+   "complete_separation": true,
+   "n_models_op_better": 5,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "pair_iptm_BC": {
+   "op_mean": 0.424,
+   "sc_mean": 0.37,
+   "higher_mean": "op",
+   "direction": 0,
+   "complete_separation": true,
+   "n_models_op_better": null,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "pae_min_A_to_DNA": {
+   "op_mean": 5.628,
+   "sc_mean": 27.718,
+   "higher_mean": "sc",
+   "direction": -1,
+   "complete_separation": true,
+   "n_models_op_better": 5,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "pae_min_DNA_to_A": {
+   "op_mean": 9.702,
+   "sc_mean": 29.29,
+   "higher_mean": "sc",
+   "direction": -1,
+   "complete_separation": true,
+   "n_models_op_better": 5,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "plddt_A_all": {
+   "op_mean": 89.794,
+   "sc_mean": 87.36,
+   "higher_mean": "op",
+   "direction": 1,
+   "complete_separation": true,
+   "n_models_op_better": 5,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "plddt_A_CA": {
+   "op_mean": 93.158,
+   "sc_mean": 91.276,
+   "higher_mean": "op",
+   "direction": 1,
+   "complete_separation": true,
+   "n_models_op_better": 5,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "plddt_DNA": {
+   "op_mean": 60.944,
+   "sc_mean": 56.456,
+   "higher_mean": "op",
+   "direction": 1,
+   "complete_separation": true,
+   "n_models_op_better": 5,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "contacts_lt4_total": {
+   "op_mean": 150.4,
+   "sc_mean": 33.0,
+   "higher_mean": "op",
+   "direction": 0,
+   "complete_separation": true,
+   "n_models_op_better": null,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "d_FR_DNA": {
+   "op_mean": 2.398,
+   "sc_mean": 42.906,
+   "higher_mean": "sc",
+   "direction": 0,
+   "complete_separation": false,
+   "n_models_op_better": null,
+   "note": null
+  },
+  "d_DPPY_B35": {
+   "op_mean": 26.666,
+   "sc_mean": 106.302,
+   "higher_mean": "sc",
+   "direction": 0,
+   "complete_separation": false,
+   "n_models_op_better": null,
+   "note": null
+  },
+  "d_DPPY_C6": {
+   "op_mean": 35.522,
+   "sc_mean": 100.056,
+   "higher_mean": "sc",
+   "direction": 0,
+   "complete_separation": false,
+   "n_models_op_better": null,
+   "note": null
+  },
+  "plddt_helix_184_199": {
+   "op_mean": 80.952,
+   "sc_mean": 77.982,
+   "higher_mean": "op",
+   "direction": 1,
+   "complete_separation": true,
+   "n_models_op_better": 5,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "exact_permutation_p_one_sided_if_complete_separation": 0.00397,
+  "exact_permutation_p_two_sided_if_complete_separation": 0.00794
+ },
+ "orientation_summary": {
+  "operator_models_10": {
+   "forward": [
+    "op_m1",
+    "op_m2",
+    "op_m3",
+    "op_m4",
+    "opnt_m0",
+    "opnt_m1"
+   ],
+   "flipped": [
+    "op_m0",
+    "opnt_m2",
+    "opnt_m3",
+    "opnt_m4"
+   ]
+  },
+  "d_DPPY_near_base15_operator": [
+   10.55,
+   14.6
+  ],
+  "d_DPPY_near_base15_base_operator": [
+   16.62,
+   20.49
+  ],
+  "d_DPPY_far_base15_operator": [
+   84.76,
+   91.41
+  ],
+  "d_DPPY_near_base15_forward": [
+   11.34,
+   14.6
+  ],
+  "d_DPPY_far_base15_flipped": [
+   85.66,
+   91.41
+  ],
+  "op": {
+   "orientation_per_model": [
+    "flipped",
+    "forward",
+    "forward",
+    "forward",
+    "forward"
+   ],
+   "d_DPPY_near_base15": [
+    10.55,
+    12.44
+   ],
+   "d_DPPY_near_base15_base": [
+    16.62,
+    18.35
+   ],
+   "d_DPPY_far_base15": [
+    85.66,
+    90.84
+   ],
+   "closest_to_near_base15_base_res": [
+    [
+     157,
+     "R"
+    ]
+   ]
+  },
+  "sc": {
+   "orientation_per_model": [
+    "none",
+    "none",
+    "none",
+    "none",
+    "none"
+   ],
+   "d_DPPY_near_base15": [
+    25.45,
+    119.43
+   ],
+   "d_DPPY_near_base15_base": [
+    26.29,
+    122.46
+   ],
+   "d_DPPY_far_base15": [
+    62.28,
+    208.19
+   ],
+   "closest_to_near_base15_base_res": [
+    [
+     82,
+     "A"
+    ],
+    [
+     185,
+     "F"
+    ],
+    [
+     197,
+     "R"
+    ],
+    [
+     201,
+     "K"
+    ],
+    [
+     206,
+     "D"
+    ]
+   ]
+  },
+  "opnt": {
+   "orientation_per_model": [
+    "forward",
+    "forward",
+    "flipped",
+    "flipped",
+    "flipped"
+   ],
+   "d_DPPY_near_base15": [
+    12.59,
+    14.6
+   ],
+   "d_DPPY_near_base15_base": [
+    18.25,
+    20.49
+   ],
+   "d_DPPY_far_base15": [
+    84.76,
+    91.41
+   ],
+   "closest_to_near_base15_base_res": [
+    [
+     157,
+     "R"
+    ]
+   ]
+  }
+ },
+ "comparison_opnt": {
+  "job": "UPF31_129_operator_40bp_notemplate",
+  "seed": "129004",
+  "ranges": {
+   "iptm": [
+    0.3,
+    0.42
+   ],
+   "ptm": [
+    0.75,
+    0.78
+   ],
+   "ranking_score": [
+    0.42,
+    0.52
+   ],
+   "pair_iptm_AB": [
+    0.28,
+    0.4
+   ],
+   "pair_iptm_AC": [
+    0.29,
+    0.41
+   ],
+   "pair_iptm_BC": [
+    0.4,
+    0.44
+   ],
+   "pae_min_A_to_DNA": [
+    5.47,
+    5.73
+   ],
+   "pae_min_DNA_to_A": [
+    8.31,
+    10.74
+   ],
+   "pae_min_A_to_B": [
+    5.72,
+    6.56
+   ],
+   "pae_min_A_to_C": [
+    5.47,
+    5.73
+   ],
+   "pae_min_B_to_A": [
+    8.31,
+    11.08
+   ],
+   "pae_min_C_to_A": [
+    8.55,
+    10.76
+   ],
+   "pae_min_B_to_C": [
+    1.38,
+    1.5
+   ],
+   "pae_min_C_to_B": [
+    1.37,
+    1.45
+   ],
+   "plddt_A_all": [
+    88.39,
+    88.78
+   ],
+   "plddt_A_CA": [
+    91.89,
+    92.26
+   ],
+   "plddt_B": [
+    57.53,
+    61.32
+   ],
+   "plddt_C": [
+    58.26,
+    60.83
+   ],
+   "plddt_DNA": [
+    57.89,
+    61.08
+   ],
+   "plddt_helix_184_199": [
+    79.49,
+    80.54
+   ],
+   "plddt_DPPY_92_95": [
+    88.14,
+    89.13
+   ],
+   "plddt_F185": [
+    74.12,
+    75.88
+   ],
+   "plddt_R186": [
+    69.34,
+    70.88
+   ],
+   "plddt_D92": [
+    91.72,
+    92.33
+   ],
+   "contacts_lt4_AB": [
+    25.0,
+    81.0
+   ],
+   "contacts_lt4_AC": [
+    41.0,
+    75.0
+   ],
+   "contacts_lt4_total": [
+    100.0,
+    132.0
+   ],
+   "contacts_lt2": [
+    2.0,
+    4.0
+   ],
+   "contacts_lt15": [
+    0.0,
+    2.0
+   ],
+   "min_atom_dist_A_DNA": [
+    1.08,
+    1.94
+   ],
+   "n_contact_res": [
+    12.0,
+    18.0
+   ],
+   "n_contact_operator": [
+    65.0,
+    73.0
+   ],
+   "n_contact_outside": [
+    27.0,
+    66.0
+   ],
+   "d_F185_DNA": [
+    1.67,
+    2.5
+   ],
+   "d_R186_DNA": [
+    2.69,
+    3.0
+   ],
+   "d_FR_DNA": [
+    1.67,
+    2.5
+   ],
+   "d_DPPY_B35": [
+    12.59,
+    91.41
+   ],
+   "d_DPPY_C6": [
+    23.16,
+    91.47
+   ],
+   "d_DPPY_B35_base": [
+    18.25,
+    91.78
+   ],
+   "d_DPPY_C6_base": [
+    23.16,
+    91.47
+   ],
+   "d_D92_B35_base": [
+    19.83,
+    91.99
+   ],
+   "d_D92_C6_base": [
+    24.02,
+    91.83
+   ],
+   "d_B35_C6": [
+    2.78,
+    2.84
+   ],
+   "d_DPPY_C35": [
+    12.86,
+    84.89
+   ],
+   "d_DPPY_C35_base": [
+    18.83,
+    85.83
+   ],
+   "d_D92_C35_base": [
+    19.78,
+    85.83
+   ],
+   "d_C35_B6": [
+    2.72,
+    2.85
+   ],
+   "d_DPPY_near_base15": [
+    12.59,
+    14.6
+   ],
+   "d_DPPY_near_base15_base": [
+    18.25,
+    20.49
+   ],
+   "d_D92_near_base15_base": [
+    19.78,
+    21.58
+   ],
+   "d_DPPY_far_base15": [
+    84.76,
+    91.41
+   ],
+   "pae_min_A_to_DNA_entries": [
+    5.47,
+    6.56
+   ],
+   "pae_min_DNA_to_A_entries": [
+    8.31,
+    11.08
+   ],
+   "contact_res_union": [
+    2,
+    10,
+    11,
+    13,
+    14,
+    155,
+    156,
+    157,
+    158,
+    160,
+    185,
+    186,
+    188,
+    189,
+    190,
+    192,
+    193,
+    197,
+    198
+   ],
+   "contact_res_core_all5": [
+    10,
+    14,
+    155,
+    157,
+    160,
+    185,
+    186,
+    189,
+    193,
+    197
+   ],
+   "base_contacts_B_union": [
+    12,
+    13,
+    14,
+    15,
+    26,
+    27,
+    28
+   ],
+   "base_contacts_C_union": [
+    12,
+    13,
+    14,
+    15,
+    23,
+    25,
+    26,
+    27,
+    28
+   ],
+   "F185_base_contacts_union": [
+    "B12(A)",
+    "B13(T)",
+    "C12(A)",
+    "C13(T)"
+   ],
+   "R186_base_contacts_union": [
+    "B13(T)",
+    "B14(C)",
+    "B27(G)",
+    "B28(A)",
+    "C26(C)",
+    "C27(G)",
+    "C28(A)"
+   ],
+   "F185_nucleotide_contacts_union": [
+    "B11(C)",
+    "B12(A)",
+    "B13(T)",
+    "C11(C)",
+    "C12(A)",
+    "C13(T)"
+   ],
+   "R186_nucleotide_contacts_union": [
+    "B13(T)",
+    "B14(C)",
+    "B27(G)",
+    "B28(A)",
+    "C13(T)",
+    "C26(C)",
+    "C27(G)",
+    "C28(A)"
+   ],
+   "closest_to_B35_base_union": [
+    [
+     157,
+     "R"
+    ],
+    [
+     209,
+     "E"
+    ]
+   ],
+   "closest_to_B35_all_union": [
+    [
+     157,
+     "R"
+    ],
+    [
+     209,
+     "E"
+    ]
+   ],
+   "orientation_per_model": [
+    "forward",
+    "forward",
+    "flipped",
+    "flipped",
+    "flipped"
+   ]
+  },
+  "iptm": {
+   "op_mean": 0.354,
+   "extra_mean": 0.346,
+   "complete_separation": false,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "ptm": {
+   "op_mean": 0.768,
+   "extra_mean": 0.76,
+   "complete_separation": false,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "ranking_score": {
+   "op_mean": 0.466,
+   "extra_mean": 0.458,
+   "complete_separation": false,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "pair_iptm_AB": {
+   "op_mean": 0.342,
+   "extra_mean": 0.33,
+   "complete_separation": false,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "pair_iptm_AC": {
+   "op_mean": 0.34,
+   "extra_mean": 0.334,
+   "complete_separation": false,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "pair_iptm_BC": {
+   "op_mean": 0.424,
+   "extra_mean": 0.42,
+   "complete_separation": false,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "pae_min_A_to_DNA": {
+   "op_mean": 5.628,
+   "extra_mean": 5.582,
+   "complete_separation": false,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "pae_min_DNA_to_A": {
+   "op_mean": 9.702,
+   "extra_mean": 9.848,
+   "complete_separation": false,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "plddt_A_all": {
+   "op_mean": 89.794,
+   "extra_mean": 88.552,
+   "complete_separation": false,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "plddt_A_CA": {
+   "op_mean": 93.158,
+   "extra_mean": 92.028,
+   "complete_separation": false,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "plddt_DNA": {
+   "op_mean": 60.944,
+   "extra_mean": 59.066,
+   "complete_separation": false,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "contacts_lt4_total": {
+   "op_mean": 150.4,
+   "extra_mean": 118.2,
+   "complete_separation": false,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "d_FR_DNA": {
+   "op_mean": 2.398,
+   "extra_mean": 2.056,
+   "complete_separation": false,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "d_DPPY_B35": {
+   "op_mean": 26.666,
+   "extra_mean": 58.858,
+   "complete_separation": false,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "d_DPPY_C6": {
+   "op_mean": 35.522,
+   "extra_mean": 63.348,
+   "complete_separation": false,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  },
+  "plddt_helix_184_199": {
+   "op_mean": 80.952,
+   "extra_mean": 80.138,
+   "complete_separation": false,
+   "note": "models within a job share one seed (pseudo-replicates)"
+  }
+ }
+}
