@@ -4,9 +4,8 @@ This licence applies to the manuscript (MANUSCRIPT.md, MANUSCRIPT_KO.pdf), the
 derived results (results/), the figures (figures/) and the AF3 input JSON files
 (inputs/) to the extent they are authored works of the author.
 
-Copyright (c) 2026 Gilboda (@gilboda1). Version 1.0.0 (local preprint build,
-not released), 2026-12-28.
-업데이트: 2026-12-28 11:20 KST
+Copyright (c) 2026 Gilboda (@gilboda1). Version 1.0.0 (published), 2026-12-28.
+업데이트: 2026-12-28 11:36 KST
 
 You are free to:
   • Share — copy and redistribute the material in any medium or format
@@ -45,5 +44,7 @@ Suggested attribution:
   geometry, a three-job (15-model) AlphaFold 3 operator-versus-scrambled DNA
   test with a template-free control, and the distance to the catalytic DPPY
   loop."
-  Version 1.0.0 (local preprint build, not released; DOI pending), 2026-12-28
-  (업데이트: 2026-12-28 11:20 KST); ORCID 0009-0007-7658-6561.
+  Version 1.0.0 (published), 2026-12-28 (업데이트: 2026-12-28 11:36 KST).
+  GitHub Release v1.0.0 (https://github.com/jacobach5025-blip/upf31-129-audit/releases/tag/v1.0.0);
+  Zenodo v1.0.0 Version DOI 10.5281/zenodo.25703264 (Concept DOI 10.5281/zenodo.25703263; Zenodo record
+  https://zenodo.org/records/25703264); ORCID 0009-0007-7658-6561.

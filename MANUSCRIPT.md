@@ -1,7 +1,8 @@
 # Independent computational audit of Claude Conjecture #129 — IncP-1 plasmid repressor Upf31: operator / base-15 geometry, a three-job (15-model) AlphaFold 3 operator-versus-scrambled DNA test with a template-free control, and the distance to the catalytic DPPY loop
 
-**업데이트: 2026-12-28 11:20 KST** · **Version 1.0.0 — local preprint build (not released; DOI pending)** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)**
+**업데이트: 2026-12-28 11:36 KST** · **Version 1.0.0 — published (Release v1.0.0 · Zenodo record 25703264)** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)**
 **Author:** Gilboda (@gilboda1), Ph.D. · ORCID [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561)
+**DOI:** [10.5281/zenodo.25703264](https://doi.org/10.5281/zenodo.25703264) (v1.0.0 Version DOI; Concept DOI [10.5281/zenodo.25703263](https://doi.org/10.5281/zenodo.25703263); Zenodo record <https://zenodo.org/records/25703264>)
 **Licence:** code MIT (`LICENSE`) · text, tables, figures CC BY 4.0 (`LICENSE-DATA`) · AlphaFold Server output under the AlphaFold Server Output Terms of Use (`terms_of_use.md`)
 **Companion files:** `README.md` · `MANUSCRIPT_KO.pdf` (Korean typeset version) · `results/` · `figures/` · `scripts/` · `inputs/`
 
@@ -29,9 +30,10 @@
 | --- | --- |
 | Title | An independent computational audit of Claude Conjecture #129 — IncP-1 plasmid repressor Upf31: operator / base-15 geometry, a three-job (15-model) AlphaFold 3 operator-versus-scrambled DNA test with a template-free control, and the distance to the catalytic DPPY loop |
 | Author | Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561 |
-| Version · resource type | v1.0.0 · **Preprint** (computational; not peer reviewed; no wet-lab data) · local git repository `publish/upf31-129-audit/` |
-| Status | Local preprint build — single local commit; **no external push, no Release, no DOI yet** (local build pending release / DOI pending) |
-| **업데이트** | **업데이트: 2026-12-28 11:20 KST** |
+| Version · resource type | v1.0.0 · **Preprint** (computational; not peer reviewed; no wet-lab data) |
+| DOI | [10.5281/zenodo.25703264](https://doi.org/10.5281/zenodo.25703264) (v1.0.0 Version DOI) · [10.5281/zenodo.25703263](https://doi.org/10.5281/zenodo.25703263) (Concept DOI) |
+| Status | Public preprint — GitHub [jacobach5025-blip/upf31-129-audit](https://github.com/jacobach5025-blip/upf31-129-audit), Release `v1.0.0` (id 500261367); Zenodo record [25703264](https://zenodo.org/records/25703264) (v1.0.0; Preprint) |
+| **업데이트** | **업데이트: 2026-12-28 11:36 KST** |
 | Data date | 2026-12-27 (KST) Phase-1 public snapshots + AF3 complex jobs 129001, 129002 (2026-12-27) and 129004 (2026-12-28) |
 | AF3 inputs | 3 submitted complex jobs: (i) Upf31(224 aa)+operator 40 bp dsDNA, `useStructureTemplate: true`, seed **129001**; (ii) same complex, `useStructureTemplate: false`, seed **129004**; (iii) Upf31+composition-matched scrambled 40 bp dsDNA, template on, seed **129002** — 5 models each = 15 models. Monomer template-free input (seed 129003) prepared, not submitted |
 | Chain map (verified) | **A = Upf31 (224 aa, MET…AVE; 1797 heavy atoms; 224 tokens) · B = 40 nt plus-strand DNA (827 heavy atoms; 40 tokens) · C = 40 nt complementary DNA (815 heavy atoms; 40 tokens)** — from each output mmCIF `label_asym_id` sequences and full-data token counts |
@@ -43,8 +45,9 @@
 
 | Version | Date · update | Changes |
 | --- | --- | --- |
-| **v1.0.0** | 2026-12-28 · **업데이트: 2026-12-28 11:20 KST** | First build of the #129 package (single local commit, no push/DOI). Phase-1 re-verification (Upf31 224 aa, 16 operators, base-15 geometry 14.5 bp, DPPY conservation, F185/R186 conservation, AFDB template circularity). **AF3 three complex jobs × 5 models = 15 models** (operator 129001 template on; operator 129004 template-free; scrambled 129002), all metrics recomputed from raw output, chain identity verified from the mmCIF sequences and token counts (A=Upf31, B=40 nt plus-strand DNA, C=40 nt complementary DNA). Figures 1–4 (300 dpi PNG + PDF), 15-model table (Appendix A), verdict table (Appendix B), glossary (Appendix C). |
+| **v1.0.0** | 2026-12-28 · **업데이트: 2026-12-28 11:36 KST** | First build of the #129 package (single commit; subsequently published as GitHub Release v1.0.0 (id 500261367, tag on `5d5287f`) and Zenodo record 25703264 — v1.0.0 Version DOI 10.5281/zenodo.25703264; Concept DOI 10.5281/zenodo.25703263). Phase-1 re-verification (Upf31 224 aa, 16 operators, base-15 geometry 14.5 bp, DPPY conservation, F185/R186 conservation, AFDB template circularity). **AF3 three complex jobs × 5 models = 15 models** (operator 129001 template on; operator 129004 template-free; scrambled 129002), all metrics recomputed from raw output, chain identity verified from the mmCIF sequences and token counts (A=Upf31, B=40 nt plus-strand DNA, C=40 nt complementary DNA). Figures 1–4 (300 dpi PNG + PDF), 15-model table (Appendix A), verdict table (Appendix B), glossary (Appendix C). |
 | — | **2026-12-28 11:20 KST** | Document update stamp of the v1.0.0 build — cover, document information table, every page header/footer, and this version history carry the same `업데이트` timestamp. |
+| — | **2026-12-28 11:36 KST** | Metadata update (DOI recorded): v1.0.0 published as GitHub Release (id 500261367) and Zenodo record 25703264 (Version DOI 10.5281/zenodo.25703264; Concept DOI 10.5281/zenodo.25703263) in README, CITATION.cff, NOTICE, MANUSCRIPT, LICENSE and LICENSE-DATA — metadata only; scientific text, numbers, scripts, figures and PDF unchanged. |
 
 ---
 
@@ -241,7 +244,7 @@ All three packaged AF3 input JSONs are identical (parsed JSON equality) to the r
 
 ## 6. Data and code availability
 
-- **Package** `publish/upf31-129-audit/`: `MANUSCRIPT.md`, `MANUSCRIPT_KO.pdf`, `README.md`, `CITATION.cff`, `NOTICE.md`, `LICENSE` (MIT), `LICENSE-DATA` (CC BY 4.0), `terms_of_use.md`, `inputs/` (5 AF3 JSONs incl. the unsubmitted monomer 129003; verified FASTA; metadata; README), `scripts/`, `results/`, `figures/`. Local git repository with a single initial commit — **no external push, no Release, no DOI (local build pending release / DOI pending)**.
+- **Package** `publish/upf31-129-audit/`: `MANUSCRIPT.md`, `MANUSCRIPT_KO.pdf`, `README.md`, `CITATION.cff`, `NOTICE.md`, `LICENSE` (MIT), `LICENSE-DATA` (CC BY 4.0), `terms_of_use.md`, `inputs/` (5 AF3 JSONs incl. the unsubmitted monomer 129003; verified FASTA; metadata; README), `scripts/`, `results/`, `figures/`. Public preprint: GitHub [jacobach5025-blip/upf31-129-audit](https://github.com/jacobach5025-blip/upf31-129-audit), Release v1.0.0 (id 500261367); Zenodo v1.0.0 Version DOI [10.5281/zenodo.25703264](https://doi.org/10.5281/zenodo.25703264) (Concept DOI [10.5281/zenodo.25703263](https://doi.org/10.5281/zenodo.25703263); record [25703264](https://zenodo.org/records/25703264)).
 - **Inputs**: AF3 job-request JSONs for `op` (129001), `sc` (129002), `opnt` (129004), monomer template-free (129003, not submitted); `UPF31_129_sequences_verified.fasta`; `UPF31_129_sequence_metadata.json`.
 - **Results**: `results/af3_10model_table.csv` / `.json` (15 rows + per-residue min distances + base min distances + sub-2 Å pairs + templates + input checks), `results/af3_summary.json` (ranges, comparisons, orientation summary), `results/verified_numbers.json` (chain-map evidence, ranges, SHA-256), `results/phase1_headline.json`, `results/sequence_verification.json`, `results/homolog_conservation.json`, `results/novelty_audit.json`, `results/zenodo_cc36_list.json`.
 - **Raw AF3 outputs are not redistributed** (AlphaFold Server Output Terms of Use). The analysis script defaults to `../../research/upf31-129` (`--af3-root` to override). If the optional template-free job folder (`af3_operator_40bp_notemplate/`) is present, it is analysed automatically and the table grows from 10 to 15 rows.
@@ -342,4 +345,4 @@ Note for `sc` rows: orientation "—" (no operator register); "near" = min(B35, 
 
 ---
 
-**문서 최종 업데이트: 2026-12-28 11:20 KST.** All numbers in this manuscript were recomputed from the raw AF3 outputs (3 jobs × 5 models = 15 models; seeds 129001, 129002, 129004) and the Phase-1 result JSONs by the scripts in `scripts/`. This is a computational preprint (local package, not released; DOI pending); no wet-lab data; not medical advice. AlphaFold Server output is subject to the AlphaFold Server Output Terms of Use.
+**문서 최종 업데이트: 2026-12-28 11:36 KST.** All numbers in this manuscript were recomputed from the raw AF3 outputs (3 jobs × 5 models = 15 models; seeds 129001, 129002, 129004) and the Phase-1 result JSONs by the scripts in `scripts/`. This is a computational preprint (v1.0.0 published preprint; Version DOI 10.5281/zenodo.25703264; Concept DOI 10.5281/zenodo.25703263); no wet-lab data; not medical advice. AlphaFold Server output is subject to the AlphaFold Server Output Terms of Use.

@@ -1,12 +1,12 @@
 # NOTICE — attribution, AF3 terms, prior-work respect and licence scope
 
-**Version 1.0.0 · 업데이트: 2026-12-28 11:20 KST**
+**Version 1.0.0 · 업데이트: 2026-12-28 11:36 KST**
 
-> **Status note.** This is a **local preprint package** — local git repository `publish/upf31-129-audit/`, single local commit, **no external push, no Release, no DOI (local build pending release / DOI pending)**. **Three** AlphaFold Server complex jobs were executed by the author (each 5 models, 15 models in total): (i) `UPF31_129_operator_complex_40bp` — Upf31 (224 aa) + operator 40 bp dsDNA (`CP014846.1:18190–18229`), `useStructureTemplate: true`, seed **129001**; (ii) `UPF31_129_operator_40bp_notemplate` — the same complex, `useStructureTemplate: false`, seed **129004** (template-free; no `templates/` directory); (iii) `UPF31_129_scrambled_complex_40bp` — Upf31 + composition-matched scrambled 40 bp dsDNA, template on, seed **129002**. The monomer template-free input (`af3_upf31_129_monomer_notemplate.json`, seed 129003) was prepared but **not submitted**.
+> **Status note.** This is a **public preprint package** — GitHub [jacobach5025-blip/upf31-129-audit](https://github.com/jacobach5025-blip/upf31-129-audit) (Release [`v1.0.0`](https://github.com/jacobach5025-blip/upf31-129-audit/releases/tag/v1.0.0), id 500261367; single commit `5d5287f`) · Zenodo record [25703264](https://zenodo.org/records/25703264) (v1.0.0 Version DOI [10.5281/zenodo.25703264](https://doi.org/10.5281/zenodo.25703264); Concept DOI [10.5281/zenodo.25703263](https://doi.org/10.5281/zenodo.25703263); resource type Preprint). **Three** AlphaFold Server complex jobs were executed by the author (each 5 models, 15 models in total): (i) `UPF31_129_operator_complex_40bp` — Upf31 (224 aa) + operator 40 bp dsDNA (`CP014846.1:18190–18229`), `useStructureTemplate: true`, seed **129001**; (ii) `UPF31_129_operator_40bp_notemplate` — the same complex, `useStructureTemplate: false`, seed **129004** (template-free; no `templates/` directory); (iii) `UPF31_129_scrambled_complex_40bp` — Upf31 + composition-matched scrambled 40 bp dsDNA, template on, seed **129002**. The monomer template-free input (`af3_upf31_129_monomer_notemplate.json`, seed 129003) was prepared but **not submitted**.
 
 ## 1. Scope
 
-This package is the record of a computational preprint prepared on 2026-12-28 (KST) that independently audits Claude Conjecture #129 (the plasmid repressor Upf31 may methylate DNA at a fixed distance outside its binding site). It contains no new wet-lab data and has not been peer reviewed. **Author:** Gilboda (@gilboda1), Ph.D. · **ORCID:** [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561). **Status:** local preprint build — single local git commit; no external push, no Release, DOI pending.
+This package is the record of a computational preprint prepared on 2026-12-28 (KST) that independently audits Claude Conjecture #129 (the plasmid repressor Upf31 may methylate DNA at a fixed distance outside its binding site). It contains no new wet-lab data and has not been peer reviewed. **Author:** Gilboda (@gilboda1), Ph.D. · **ORCID:** [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561). **Status:** public preprint — GitHub Release v1.0.0 (id 500261367) · Zenodo record 25703264 (Version DOI [10.5281/zenodo.25703264](https://doi.org/10.5281/zenodo.25703264); Concept DOI [10.5281/zenodo.25703263](https://doi.org/10.5281/zenodo.25703263)).
 
 ## 2. AI collaboration notice
 
@@ -52,4 +52,4 @@ Prior-work files were read for comparison only; their content remains under thei
 
 ---
 
-**업데이트: 2026-12-28 11:20 KST** · v1.0.0 · local preprint build (not released; DOI pending) · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561
+**업데이트: 2026-12-28 11:36 KST** · v1.0.0 · published preprint · Version DOI 10.5281/zenodo.25703264 (Concept DOI 10.5281/zenodo.25703263) · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561

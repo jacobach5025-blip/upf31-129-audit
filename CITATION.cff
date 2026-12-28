@@ -1,7 +1,7 @@
-# 업데이트: 2026-12-28 11:20 KST
-# Status: local preprint build (v1.0.0) — single local git commit; no external push, no Release, no DOI (local build pending release / DOI pending)
+# 업데이트: 2026-12-28 11:36 KST
+# Status: published preprint — GitHub Release v1.0.0 (id 500261367) · Zenodo record 25703264 (v1.0.0; resource type Preprint) · Version DOI 10.5281/zenodo.25703264 · Concept DOI 10.5281/zenodo.25703263
 cff-version: 1.2.0
-message: "If you use this manuscript, dataset or code, please cite this record (v1.0.0; local preprint build; DOI pending) and the prior work it builds on (Claude Conjecture #129, Version 3, 2026-12-17; Elg et al. 2025 Mol Biol Evol 10.1093/molbev/msaf062)."
+message: "If you use this manuscript, dataset or code, please cite this record (v1.0.0; published preprint; Version DOI 10.5281/zenodo.25703264; Concept DOI 10.5281/zenodo.25703263; Zenodo record https://zenodo.org/records/25703264; GitHub Release v1.0.0) and the prior work it builds on (Claude Conjecture #129, Version 3, 2026-12-17; Elg et al. 2025 Mol Biol Evol 10.1093/molbev/msaf062)."
 type: software
 title: "An independent computational audit of Claude Conjecture #129 — IncP-1 plasmid repressor Upf31: operator / base-15 geometry, a three-job (15-model) AlphaFold 3 operator-versus-scrambled DNA test with a template-free control, and the distance to the catalytic DPPY loop"
 abstract: >-
@@ -29,7 +29,9 @@ abstract: >-
   base 16.62-20.49 A, D92-base 17.85-21.58 A, far side 84.76-91.41 A) - no direct methyl-transfer
   geometry; orientation 6 forward / 4 flipped. The template-free job reproduces the operator
   docking signal (template circularity removed for DNA docking); absolute ipTM remains
-  low-to-moderate; no wet-lab data; not peer reviewed; no priority claim; local build, DOI pending.
+  low-to-moderate; no wet-lab data; not peer reviewed; no priority claim. Published preprint
+  (v1.0.0; Version DOI 10.5281/zenodo.25703264; Concept DOI 10.5281/zenodo.25703263; Zenodo record
+  25703264; GitHub Release v1.0.0).
 authors:
   - name: "Gilboda (@gilboda1), Ph.D."
     alias: gilboda1
@@ -49,7 +51,25 @@ keywords:
   - AlphaFold 3
   - template-free control
   - structural audit
-# v1.0.0 — local preprint build (single local git commit; no external push; no Release; no DOI — DOI pending) — 업데이트: 2026-12-28 11:20 KST
+# v1.0.0 (this version) — Version DOI: 10.5281/zenodo.25703264 — Concept DOI (all versions): 10.5281/zenodo.25703263 — Zenodo record (v1.0.0): https://zenodo.org/records/25703264 — GitHub: https://github.com/jacobach5025-blip/upf31-129-audit — Release v1.0.0 (id 500261367): https://github.com/jacobach5025-blip/upf31-129-audit/releases/tag/v1.0.0 — 업데이트: 2026-12-28 11:36 KST
+doi: "10.5281/zenodo.25703264"
+url: "https://github.com/jacobach5025-blip/upf31-129-audit"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25703264"
+    description: "Version DOI of v1.0.0 (this version; Zenodo record 25703264, resource type Preprint)"
+  - type: doi
+    value: "10.5281/zenodo.25703263"
+    description: "Concept DOI (all versions; resolves to the latest version, v1.0.0)"
+  - type: url
+    value: "https://zenodo.org/records/25703264"
+    description: "Zenodo record (v1.0.0; Preprint)"
+  - type: url
+    value: "https://github.com/jacobach5025-blip/upf31-129-audit/releases/tag/v1.0.0"
+    description: "GitHub Release v1.0.0 (id 500261367)"
+  - type: url
+    value: "https://github.com/jacobach5025-blip/upf31-129-audit"
+    description: "GitHub repository"
 # Related record: Claude Conjecture #129 https://conjectures.claude.com/genome-gazing/129
 references:
   - type: article
@@ -80,4 +100,4 @@ references:
     end: 500
     year: 2024
 
-# 업데이트: 2026-12-28 11:20 KST · v1.0.0 local preprint build (not released; DOI pending) · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561
+# 업데이트: 2026-12-28 11:36 KST · v1.0.0 published (Version DOI 10.5281/zenodo.25703264; Concept DOI 10.5281/zenodo.25703263) · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561

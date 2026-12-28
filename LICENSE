@@ -22,7 +22,7 @@ SOFTWARE.
 
 Note: this licence applies to the code in this package (scripts/). Derived
 data, tables, figures and the manuscript are released under CC BY 4.0
-(LICENSE-DATA), 업데이트 2026-12-28 11:20 KST. Source data remain subject to
+(LICENSE-DATA), 업데이트 2026-12-28 11:36 KST. Source data remain subject to
 the terms of their original providers; see NOTICE.md. AlphaFold Server output
 (the three completed complex jobs: UPF31_129_operator_complex_40bp, seed
 129001; UPF31_129_operator_40bp_notemplate, seed 129004; and

@@ -1,9 +1,12 @@
-# #129 Upf31 (IncP-1 plasmid) — independent computational preprint package: operator / base-15 geometry and a three-job (15-model) AlphaFold 3 operator-versus-scrambled DNA test with a template-free control (v1.0.0 local build; not released; DOI pending)
+# #129 Upf31 (IncP-1 plasmid) — independent computational preprint package: operator / base-15 geometry and a three-job (15-model) AlphaFold 3 operator-versus-scrambled DNA test with a template-free control (v1.0.0 public preprint; Zenodo Version DOI 10.5281/zenodo.25703264; Concept DOI 10.5281/zenodo.25703263)
 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25703264-brightgreen.svg)](https://doi.org/10.5281/zenodo.25703264)
+[![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.25703263-blue.svg)](https://doi.org/10.5281/zenodo.25703263)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0007--7658--6561-A6CE39.svg)](https://orcid.org/0009-0007-7658-6561)
 
-**업데이트: 2026-12-28 11:20 KST** · **Version 1.0.0** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)** · **Status: local git repository, single local commit — no external push, no Release, no DOI (local build pending release / DOI pending)**
+**업데이트: 2026-12-28 11:36 KST** · **Version 1.0.0** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)** · **v1.0.0 Version DOI: [10.5281/zenodo.25703264](https://doi.org/10.5281/zenodo.25703264)** · **Concept DOI: [10.5281/zenodo.25703263](https://doi.org/10.5281/zenodo.25703263)** (all versions)
 **Author:** Gilboda (@gilboda1), Ph.D. · ORCID [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561)
+**Status:** public preprint — GitHub [jacobach5025-blip/upf31-129-audit](https://github.com/jacobach5025-blip/upf31-129-audit) · Release [`v1.0.0`](https://github.com/jacobach5025-blip/upf31-129-audit/releases/tag/v1.0.0) (id 500261367) · Zenodo record [25703264](https://zenodo.org/records/25703264) (v1.0.0, Preprint)
 **Licence:** code MIT (`LICENSE`) · text, tables, figures CC BY 4.0 (`LICENSE-DATA`) · AF3-derived data under the AlphaFold Server Output Terms of Use (`terms_of_use.md`)
 **English manuscript:** [`MANUSCRIPT.md`](MANUSCRIPT.md) · **Korean PDF:** [`MANUSCRIPT_KO.pdf`](MANUSCRIPT_KO.pdf) · **Audit notice:** [`NOTICE.md`](NOTICE.md)
 
@@ -83,7 +86,7 @@ An independent computational audit of **Claude Conjecture #129** (*The plasmid r
 | `MANUSCRIPT.md` | Full English manuscript (abstract, methods, results, discussion, limitations, references, Appendix A 15-model table, Appendix B verdict table, Appendix C glossary) |
 | `MANUSCRIPT_KO.pdf` | Korean manuscript PDF (ReportLab, Noto Sans/Serif KR; cover, document information table, version history, header/footer with `업데이트` stamp, all four figures and tables) |
 | `README.md` | This file |
-| `CITATION.cff` | Citation metadata (author: Gilboda (@gilboda1), Ph.D.; ORCID 0009-0007-7658-6561; v1.0.0; local build, DOI pending) |
+| `CITATION.cff` | Citation metadata (author: Gilboda (@gilboda1), Ph.D.; ORCID 0009-0007-7658-6561; v1.0.0; Version DOI 10.5281/zenodo.25703264; Concept DOI 10.5281/zenodo.25703263) |
 | `NOTICE.md` | Attribution, AI-collaboration notice, prior-work respect, AF3 terms, what the package does NOT claim |
 | `LICENSE`, `LICENSE-DATA` | MIT (code) · CC BY 4.0 (text, tables, figures) |
 | `terms_of_use.md` | AlphaFold Server Output Terms of Use (verbatim copy) |
@@ -132,4 +135,4 @@ If the optional template-free folder `research/upf31-129/af3_operator_40bp_notem
 
 ---
 
-**Suggested citation:** Gilboda (@gilboda1), Ph.D. *Independent computational audit of Claude Conjecture #129 — IncP-1 plasmid repressor Upf31: operator / base-15 geometry, a three-job (15-model) AlphaFold 3 operator-versus-scrambled DNA test with a template-free control, and the distance to the catalytic DPPY loop.* Version 1.0.0, local preprint build (not released; DOI pending), 2026-12-28 (업데이트: 2026-12-28 11:20 KST); ORCID 0009-0007-7658-6561.
+**Suggested citation:** Gilboda (@gilboda1), Ph.D. *Independent computational audit of Claude Conjecture #129 — IncP-1 plasmid repressor Upf31: operator / base-15 geometry, a three-job (15-model) AlphaFold 3 operator-versus-scrambled DNA test with a template-free control, and the distance to the catalytic DPPY loop.* Version 1.0.0, 2026-12-28 (업데이트: 2026-12-28 11:36 KST). Zenodo v1.0.0 Version DOI [10.5281/zenodo.25703264](https://doi.org/10.5281/zenodo.25703264) (Concept DOI [10.5281/zenodo.25703263](https://doi.org/10.5281/zenodo.25703263); record <https://zenodo.org/records/25703264>); GitHub Release v1.0.0 (<https://github.com/jacobach5025-blip/upf31-129-audit/releases/tag/v1.0.0>); ORCID 0009-0007-7658-6561.
